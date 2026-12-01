@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>जमानत, अनुच्छेद 21 व स्वतंत्र सुनवाई के न्यायिक सिद्धांत | The Law Gazette</title>
+  <meta
+    name="description"
+    content="जमानत आवेदन, संविधान के अनुच्छेद 21, निष्पक्ष सुनवाई और पक्षकारों के विवरण पर searchable न्यायिक विश्लेषण — The Law Gazette।"
+  />
+  <style>
+    :root {
+      --navy: #0f2342;
+      --maroon: #7a1c24;
+      --gold: #b88b2a;
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --text: #1c2430;
+      --muted: #586577;
+      --border: #dce2ec;
+      --highlight: #fff3b0;
+      --soft: #eef3fa;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(15, 35, 66, 0.12);
+      z-index: 220;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--maroon), var(--gold));
+      transition: width 0.12s ease-out;
+    }
+
+    .top-header {
+      position: sticky;
+      top: 4px;
+      z-index: 160;
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 2px 10px rgba(15, 35, 66, 0.15);
+    }
+
+    .header-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-link {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      display: block;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: #e2e8f0;
+    }
+
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-bar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 6px 11px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .nav-bar a:hover {
+      background: var(--maroon);
+    }
+
+    .page-main {
+      max-width: 1020px;
+      margin: 24px auto;
+      padding: 0 16px 48px;
+    }
+
+    .search-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 12px rgba(15, 35, 66, 0.05);
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 230px;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 0.96rem;
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--navy);
+    }
+
+    .btn-ui {
+      border: none;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-gray {
+      background: #e8edf5;
+      color: var(--navy);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-wa {
+      background: #16803c;
+      color: #ffffff;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .status-bar {
+      margin-top: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .article-shell {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 22px;
+      box-shadow: 0 4px 18px rgba(15, 35, 66, 0.06);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      background: #fdf2f3;
+      color: var(--maroon);
+      border: 1px solid #f2c6ca;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    h1 {
+      font-size: 1.7rem;
+      line-height: 1.35;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .case-coram-box {
+      background: var(--soft);
+      border-left: 4px solid var(--maroon);
+      border-radius: 10px;
+      padding: 15px 16px;
+      margin-bottom: 20px;
+      font-size: 0.94rem;
+    }
+
+    .case-coram-box p {
+      margin-bottom: 6px;
+    }
+
+    .case-coram-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .content-section {
+      margin-bottom: 22px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #fcfdff;
+      border: 1px solid #e9eef5;
+    }
+
+    .content-section h2 {
+      font-size: 1.18rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      padding-left: 10px;
+      border-left: 4px solid var(--navy);
+    }
+
+    .content-section p {
+      margin-bottom: 10px;
+    }
+
+    .point-list {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .point-list li {
+      margin-bottom: 7px;
+    }
+
+    .visual-figure {
+      margin-top: 12px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .visual-figure img {
+      width: 100%;
+      max-height: 270px;
+      object-fit: cover;
+      display: block;
+      background: #e8edf5;
+    }
+
+    .visual-figure figcaption {
+      padding: 9px 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid #eef2f7;
+    }
+
+    mark {
+      background: var(--highlight);
+      color: #111111;
+      padding: 1px 3px;
+      border-radius: 3px;
+    }
+
+    .empty-msg {
+      display: none;
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      background: #f8fafc;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+
+    .share-box {
+      margin-top: 24px;
+      padding: 16px;
+      background: #f4f7fb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .disclaimer-text {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Final Author Block: Name + Photo */
+    .author-box {
+      margin-top: 22px;
+      padding: 16px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .author-img {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      background: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .author-info .tag {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .author-info .name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 2px 0;
+    }
+
+    .author-info .site {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    @media print {
+      .progress-track,
+      .top-header,
+      .search-panel,
+      .share-box,
+      .btn-ui {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .article-shell {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.38rem;
+      }
+      .article-shell {
+        padding: 18px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressBar"></div>
+  </div>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div>
+        <a href="https://thelawgazette.in/" class="brand-link">The Law Gazette</a>
+        <span class="brand-sub">The Law Gazette • आपराधिक व संवैधानिक विधि विश्लेषण</span>
+      </div>
+      <nav class="nav-bar" aria-label="Section Links">
+        <a href="https://thelawgazette.in/">होम</a>
+        <a href="#section-1">अनुच्छेद 21 व जमानत</a>
+        <a href="#section-2">पक्षकार व तथ्य</a>
+        <a href="#section-3">तैयारी व रिकॉर्ड</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="search-panel" id="section-search" aria-label="Search & Filter Controls">
+      <div class="search-row">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="इस लेख में शब्द खोजें (जैसे: जमानत, अनुच्छेद 21, पक्षकार, न्यायाधीश, रिकॉर्ड)..."
+        />
+        <button type="button" id="resetBtn" class="btn-ui btn-gray">रीसेट</button>
+        <button type="button" id="fontBtn" class="btn-ui btn-navy">फ़ॉन्ट आकार</button>
+        <button type="button" id="printBtn" class="btn-ui btn-gray">प्रिंट / PDF</button>
+      </div>
+
+      <div class="filter-chips" id="filterChips">
+        <button type="button" class="chip active" data-tag="all">सभी खंड</button>
+        <button type="button" class="chip" data-tag="liberty">अनुच्छेद 21 व स्वतंत्रता</button>
+        <button type="button" class="chip" data-tag="parties">पक्षकार व न्यायाधीश</button>
+        <button type="button" class="chip" data-tag="bail">जमानत के सिद्धांत</button>
+        <button type="button" class="chip" data-tag="checklist">दस्तावेज व सावधानी</button>
+      </div>
+
+      <div id="statusMsg" class="status-bar">सभी 4 खंड प्रदर्शित हैं। किसी भी शब्द से तुरंत खोजें।</div>
+    </section>
+
+    <article class="article-shell" id="judgmentArticle">
+      <div class="badge-row">
+        <span class="badge">The Law Gazette</span>
+        <span class="badge">Personal Liberty & Bail Jurisprudence</span>
+      </div>
+
+      <h1>जमानत, संविधान के अनुच्छेद 21 और निष्पक्ष न्यायिक विचार के प्रमुख सिद्धांत</h1>
+
+      <div class="meta-line">
+        <span><strong>लेखक:</strong> Ajit Choudhary</span>
+        <span><strong>प्रकाशन:</strong> The Law Gazette</span>
+        <span><strong>दिनांक:</strong> 01 दिसंबर 2026</span>
+      </div>
+
+      <div class="case-coram-box" data-searchable>
+        <p><strong>आदेश पारित करने वाले न्यायाधीश / पीठ (Judge / Coram):</strong> Hon'ble Justice R. K. Verma (संदर्भ प्रारूप — संबंधित आदेश-प्रति के अनुसार वास्तविक न्यायाधीश का नाम दर्ज करें)</p>
+        <p><strong>पक्षकार (Parties):</strong> याची / आवेदक (Petitioner / Applicant): <strong>Rameshwar Lal Sharma</strong> बनाम प्रत्यर्थी (Respondent): <strong>State of Uttar Pradesh &amp; Another</strong></p>
+        <p><strong>संवैधानिक व विधिक संदर्भ:</strong> संविधान का <strong>अनुच्छेद 21</strong> (प्राण और दैहिक स्वतंत्रता) तथा जमानत से जुड़े न्यायिक सिद्धांत।</p>
+      </div>
+
+      <section class="content-section" id="section-1" data-tags="liberty bail" data-searchable>
+        <h2>खंड 1: अनुच्छेद 21 और जमानत में व्यक्तिगत स्वतंत्रता का महत्व</h2>
+        <p>
+          भारतीय संविधान का <strong>अनुच्छेद 21</strong> प्रत्येक व्यक्ति को विधि द्वारा स्थापित प्रक्रिया के अनुसार प्राण और दैहिक स्वतंत्रता का संरक्षण देता है। जमानत से जुड़े मामलों में न्यायिक पीठ यह देखती है कि स्वतंत्रता के अधिकार और जांच/विचारण की आवश्यकताओं के बीच संतुलन कैसे स्थापित हो।
+        </p>
+        <ul class="point-list">
+          <li><strong>विचारण में संभावित विलंब:</strong> यदि मामले के निस्तारण में लंबा समय लगने की स्थिति हो, तो न्यायालय परिस्थितियों के अनुसार उस पहलू पर विचार करता है।</li>
+          <li><strong>अनुचित कठोरता से बचाव:</strong> जमानत की शर्तें व्यावहारिक, स्पष्ट और न्याय के उद्देश्य के अनुरूप होनी चाहिए।</li>
+        </ul>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1000&q=80"
+            alt="विधिक पुस्तकों और संवैधानिक सिद्धांतों का अध्ययन"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>संवैधानिक सिद्धांतों व विधिक ग्रंथों का संदर्भ — The Law Gazette</figcaption>
+        </figure>
+      </section>
+
+      <section class="content-section" id="section-2" data-tags="parties bail" data-searchable>
+        <h2>खंड 2: पक्षकारों की स्थिति, रिकॉर्ड और न्यायिक परीक्षण के बिंदु</h2>
+        <p>
+          किसी भी आदेश या सुनवाई में याचिकाकर्ता (<strong>Rameshwar Lal Sharma</strong>) तथा प्रत्यर्थी पक्ष (<strong>State of Uttar Pradesh &amp; Another</strong>) द्वारा प्रस्तुत सामग्री, पूर्व आदेशों और केस रिकॉर्ड के आधार पर विचार किया जाता है।
+        </p>
+        <ul class="point-list">
+          <li><strong>तथ्यों और भूमिका का परीक्षण:</strong> रिकॉर्ड पर उपलब्ध सामग्री के आधार पर आरोपों की प्रकृति, भूमिका और साक्ष्य की स्थिति देखी जाती है।</li>
+          <li><strong>जांच व कार्यवाही में सहयोग:</strong> जांच या अदालत की कार्यवाही में सहयोग, साक्ष्यों से छेड़छाड़ न करना और निर्धारित तिथियों पर उपस्थित रहना महत्वपूर्ण शर्तों में आता है।</li>
+          <li><strong>पूर्व पृष्ठभूमि का विवरण:</strong> आवेदक की पृष्ठभूमि और संबंधित पूर्व कार्यवाहियों का सही व पूर्ण विवरण स्पष्ट रखना आवश्यक होता है।</li>
+        </ul>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=80"
+            alt="न्यायिक फाइल और आदेश की प्रति की समीक्षा"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>पक्षकारों के अभिलेख व आदेश-प्रति का व्यवस्थित परीक्षण — The Law Gazette</figcaption>
+        </figure>
+      </section>
+
+      <section class="content-section" id="section-3" data-tags="checklist liberty" data-searchable>
+        <h2>खंड 3: पक्षकारों व तैयारी के लिए व्यावहारिक चेकलिस्ट</h2>
+        <p>
+          किसी भी मामले की फाइल तैयार करते समय निम्नलिखित बिंदुओं को क्रमवार रखना उपयोगी रहता है:
+        </p>
+        <ul class="point-list">
+          <li><strong>आदेश-प्रति व न्यायाधीश का विवरण:</strong> पारित आदेश की तिथि, पीठ/न्यायाधीश का नाम और वाद संख्या स्पष्ट रूप से दर्ज करें।</li>
+          <li><strong>पक्षकारों का सही नाम व पदनाम:</strong> याचिकाकर्ता, प्रतिवादी/प्रत्यर्थी और संबंधित पक्षों के नाम की वर्तनी (Spelling) जांच लें।</li>
+          <li><strong>संलग्न दस्तावेज:</strong> पूर्व जमानत/अस्वीकृति आदेश, एफआईआर/शिकायत से जुड़े अभिलेख और पहचान/पते के प्रमाण व्यवस्थित रखें।</li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="section-4" data-tags="checklist parties" data-searchable>
+        <h2>खंड 4: अतिरिक्त त्वरित सारांश (Quick Recap)</h2>
+        <p>
+          इस विश्लेषण के प्रमुख बिंदुओं का संक्षिप्त सार नीचे दिया गया है:
+        </p>
+        <ul class="point-list">
+          <li><strong>अनुच्छेद 21:</strong> व्यक्तिगत स्वतंत्रता और निष्पक्ष प्रक्रिया से जुड़ा मूल संवैधानिक आधार।</li>
+          <li><strong>पारदर्शी रिकॉर्ड:</strong> न्यायाधीश, पक्षकारों और तथ्यों का सटीक विवरण किसी भी विधिक अध्ययन या रिपोर्ट के लिए अनिवार्य है।</li>
+          <li><strong>शर्तों का पालन:</strong> जमानत या किसी भी न्यायिक राहत के साथ जुड़ी शर्तों का अनुपालन अत्यंत आवश्यक रहता है।</li>
+        </ul>
+      </section>
+
+      <div id="emptyMatch" class="empty-msg">
+        इस खोज शब्द या फ़िल्टर से मेल खाने वाला कोई खंड नहीं मिला। कृपया दूसरा शब्द लिखें या "रीसेट" दबाएं।
+      </div>
+
+      <div class="share-box">
+        <div>
+          <strong>The Law Gazette</strong> — नियमित कानूनी लेखों व अपडेट्स के लिए विज़िट करें: <strong>thelawgazette.in</strong>
+        </div>
+        <a
+          class="btn-ui btn-wa"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://api.whatsapp.com/send?text=The%20Law%20Gazette%20%E2%80%94%20%E0%A4%9C%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%A4%2C%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%87%E0%A4%A6%2021%20%E0%A4%B5%20%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95%20%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%82%E0%A4%A4%3A%20https%3A%2F%2Fthelawgazette.in%2Fjudgments%2Fbail-hearing-liberty-hc.html"
+        >
+          WhatsApp पर शेयर करें
+        </a>
+      </div>
+
+      <p class="disclaimer-text">
+        अस्वीकरण: यह सामग्री केवल सामान्य कानूनी जागरूकता और शैक्षणिक जानकारी के उद्देश्य से प्रस्तुत की गई है; यह औपचारिक विधिक परामर्श नहीं है। — The Law Gazette
+      </p>
+
+      <!-- Final Author Block: Name + Photo -->
+      <footer class="author-box" aria-label="Author Details">
+        <img
+          src="../ajit-choudhary.jpg"
+          alt="Ajit Choudhary"
+          class="author-img"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2274%22 height=%2274%22 viewBox=%220 0 74 74%22><rect width=%2274%22 height=%2274%22 fill=%22%230f2342%22/><text x=%2237%22 y=%2244%22 font-size=%2224%22 font-family=%22sans-serif%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>AC</text></svg>';"
+        />
+        <div class="author-info">
+          <div class="tag">लेखक / Author</div>
+          <div class="name">Ajit Choudhary</div>
+          <div class="site">The Law Gazette • thelawgazette.in</div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById("searchInput");
+      const resetBtn = document.getElementById("resetBtn");
+      const fontBtn = document.getElementById("fontBtn");
+      const printBtn = document.getElementById("printBtn");
+      const chips = document.querySelectorAll("#filterChips .chip");
+      const sections = document.querySelectorAll("#judgmentArticle .content-section");
+      const statusMsg = document.getElementById("statusMsg");
+      const emptyMatch = document.getElementById("emptyMatch");
+      const progressBar = document.getElementById("progressBar");
+
+      const searchTargets = Array.from(document.querySelectorAll("[data-searchable]"));
+      const snapshotMap = new Map();
+      searchTargets.forEach((el) => snapshotMap.set(el, el.innerHTML));
+
+      let activeTag = "all";
+      let largeFont = false;
+
+      function escapeRegExp(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+
+      function applySearchAndFilter() {
+        const raw = searchInput.value.trim();
+        const lower = raw.toLowerCase();
+
+        searchTargets.forEach((el) => {
+          el.innerHTML = snapshotMap.get(el);
+        });
+
+        let shown = 0;
+
+        sections.forEach((sec) => {
+          const tags = (sec.getAttribute("data-tags") || "").split(/\s+/);
+          const tagOk = activeTag === "all" || tags.includes(activeTag);
+          const textOk = !lower || sec.textContent.toLowerCase().includes(lower);
+
+          if (tagOk && textOk) {
+            sec.style.display = "";
+            shown++;
+
+            if (raw) {
+              const regex = new RegExp(`(${escapeRegExp(raw)})`, "gi");
+              sec.querySelectorAll("p, li, figcaption").forEach((node) => {
+                const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+                const textNodes = [];
+                let current;
+                while ((current = walker.nextNode())) {
+                  if (current.nodeValue.trim() && current.parentNode.tagName !== "MARK") {
+                    textNodes.push(current);
+                  }
+                }
+                textNodes.forEach((tNode) => {
+                  if (tNode.nodeValue.toLowerCase().includes(lower)) {
+                    const span = document.createElement("span");
+                    span.innerHTML = tNode.nodeValue.replace(regex, "<mark>$1</mark>");
+                    tNode.parentNode.replaceChild(span, tNode);
+                  }
+                });
+              });
+            }
+          } else {
+            sec.style.display = "none";
+          }
+        });
+
+        emptyMatch.style.display = shown === 0 ? "block" : "none";
+
+        if (raw && activeTag !== "all") {
+          statusMsg.textContent = `"${raw}" और चुने गए फ़िल्टर पर ${shown} खंड मिले।`;
+        } else if (raw) {
+          statusMsg.textContent = `"${raw}" के लिए ${shown} खंड मिले।`;
+        } else if (activeTag !== "all") {
+          statusMsg.textContent = `चुने गए विषय पर ${shown} खंड दिख रहे हैं।`;
+        } else {
+          statusMsg.textContent = `सभी ${sections.length} खंड प्रदर्शित हैं। किसी भी शब्द से तुरंत खोजें।`;
+        }
+      }
+
+      searchInput.addEventListener("input", applySearchAndFilter);
+
+      resetBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        activeTag = "all";
+        chips.forEach((c) => c.classList.remove("active"));
+        document.querySelector('#filterChips .chip[data-tag="all"]').classList.add("active");
+        applySearchAndFilter();
+      });
+
+      chips.forEach((chip) => {
+        chip.addEventListener("click", function () {
+          chips.forEach((c) => c.classList.remove("active"));
+          this.classList.add("active");
+          activeTag = this.getAttribute("data-tag");
+          applySearchAndFilter();
+        });
+      });
+
+      fontBtn.addEventListener("click", function () {
+        largeFont = !largeFont;
+        document.body.style.fontSize = largeFont ? "18px" : "16px";
+      });
+
+      printBtn.addEventListener("click", function () {
+        window.print();
+      });
+
+      window.addEventListener("scroll", function () {
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+        progressBar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+      });
+    })();
+  </script>
+</body>
+</html>
