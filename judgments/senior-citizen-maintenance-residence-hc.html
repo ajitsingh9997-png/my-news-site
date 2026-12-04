@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>वरिष्ठ नागरिक भरण-पोषण, आवास संरक्षण व अनुच्छेद 21 के सिद्धांत | The Law Gazette</title>
+  <meta
+    name="description"
+    content="वरिष्ठ नागरिक भरण-पोषण, शांतिपूर्ण आवास अधिकार, अनुच्छेद 21 और पक्षकारों के विवरण पर टैग-आधारित searchable न्यायिक विश्लेषण — The Law Gazette।"
+  />
+  <style>
+    :root {
+      --navy: #0f2342;
+      --maroon: #7a1c24;
+      --gold: #b88b2a;
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --text: #1c2430;
+      --muted: #586577;
+      --border: #dce2ec;
+      --highlight: #fff3b0;
+      --soft: #eef3fa;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.78;
+    }
+
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(15, 35, 66, 0.12);
+      z-index: 220;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--maroon), var(--gold));
+      transition: width 0.12s ease-out;
+    }
+
+    .top-header {
+      position: sticky;
+      top: 4px;
+      z-index: 160;
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 2px 10px rgba(15, 35, 66, 0.15);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-link {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      display: block;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: #e2e8f0;
+    }
+
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-bar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 6px 11px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .nav-bar a:hover {
+      background: var(--maroon);
+    }
+
+    .page-main {
+      max-width: 1040px;
+      margin: 24px auto;
+      padding: 0 16px 52px;
+    }
+
+    .search-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 12px rgba(15, 35, 66, 0.05);
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 230px;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 0.96rem;
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--navy);
+    }
+
+    .btn-ui {
+      border: none;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-gray {
+      background: #e8edf5;
+      color: var(--navy);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-wa {
+      background: #16803c;
+      color: #ffffff;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .status-bar {
+      margin-top: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .article-shell {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 18px rgba(15, 35, 66, 0.06);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      background: #fdf2f3;
+      color: var(--maroon);
+      border: 1px solid #f2c6ca;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    h1 {
+      font-size: 1.72rem;
+      line-height: 1.35;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .case-coram-box {
+      background: var(--soft);
+      border-left: 4px solid var(--maroon);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 22px;
+      font-size: 0.94rem;
+    }
+
+    .case-coram-box p {
+      margin-bottom: 7px;
+    }
+
+    .case-coram-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .content-section {
+      margin-bottom: 22px;
+      padding: 18px;
+      border-radius: 12px;
+      background: #fcfdff;
+      border: 1px solid #e9eef5;
+    }
+
+    .content-section h2 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      padding-left: 10px;
+      border-left: 4px solid var(--navy);
+    }
+
+    .content-section p {
+      margin-bottom: 10px;
+    }
+
+    .point-list {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .point-list li {
+      margin-bottom: 8px;
+    }
+
+    .section-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .tag-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: #e8eff9;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .visual-figure {
+      margin-top: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .visual-figure img {
+      width: 100%;
+      max-height: 275px;
+      object-fit: cover;
+      display: block;
+      background: #e8edf5;
+    }
+
+    .visual-figure figcaption {
+      padding: 9px 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid #eef2f7;
+    }
+
+    mark {
+      background: var(--highlight);
+      color: #111111;
+      padding: 1px 3px;
+      border-radius: 3px;
+    }
+
+    .empty-msg {
+      display: none;
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      background: #f8fafc;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+
+    .share-box {
+      margin-top: 24px;
+      padding: 16px;
+      background: #f4f7fb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .disclaimer-text {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Final Author Block: Name + Photo */
+    .author-box {
+      margin-top: 22px;
+      padding: 16px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .author-img {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      background: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .author-info .tag {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .author-info .name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 2px 0;
+    }
+
+    .author-info .site {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    @media print {
+      .progress-track,
+      .top-header,
+      .search-panel,
+      .share-box,
+      .btn-ui {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .article-shell {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.38rem;
+      }
+      .article-shell {
+        padding: 18px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressBar"></div>
+  </div>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div>
+        <a href="https://thelawgazette.in/" class="brand-link">The Law Gazette</a>
+        <span class="brand-sub">The Law Gazette • वरिष्ठ नागरिक, आवास व संवैधानिक विधि विश्लेषण</span>
+      </div>
+      <nav class="nav-bar" aria-label="Section Links">
+        <a href="https://thelawgazette.in/">होम</a>
+        <a href="#section-1">अनुच्छेद 21 व भरण-पोषण</a>
+        <a href="#section-2">आवास व पक्षकार</a>
+        <a href="#section-3">तालिका व सावधानी</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="search-panel" id="section-search" aria-label="Search & Filter Controls">
+      <div class="search-row">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="शब्द या टैग खोजें (जैसे: वरिष्ठ नागरिक, अनुच्छेद 21, आवास, भरण-पोषण, #ResidenceRights)..."
+        />
+        <button type="button" id="resetBtn" class="btn-ui btn-gray">रीसेट</button>
+        <button type="button" id="fontBtn" class="btn-ui btn-navy">फ़ॉन्ट आकार</button>
+        <button type="button" id="printBtn" class="btn-ui btn-gray">प्रिंट / PDF</button>
+      </div>
+
+      <div class="filter-chips" id="filterChips">
+        <button type="button" class="chip active" data-tag="all">सभी खंड</button>
+        <button type="button" class="chip" data-tag="maintenance">भरण-पोषण व अनुच्छेद 21</button>
+        <button type="button" class="chip" data-tag="residence">आवास व पक्षकार</button>
+        <button type="button" class="chip" data-tag="summary">संदर्भ तालिका</button>
+        <button type="button" class="chip" data-tag="checklist">सावधानी व रिकॉर्ड</button>
+      </div>
+
+      <div id="statusMsg" class="status-bar">सभी 4 खंड प्रदर्शित हैं। किसी भी शब्द या टैग से तुरंत खोजें।</div>
+    </section>
+
+    <article class="article-shell" id="judgmentArticle">
+      <div class="badge-row">
+        <span class="badge">The Law Gazette</span>
+        <span class="badge">#SeniorCitizen</span>
+        <span class="badge">#Article21</span>
+        <span class="badge">#MaintenanceAndResidence</span>
+      </div>
+
+      <h1>वरिष्ठ नागरिकों के भरण-पोषण, शांतिपूर्ण आवास अधिकार और अनुच्छेद 21 के न्यायिक सिद्धांत</h1>
+
+      <div class="meta-line">
+        <span><strong>लेखक:</strong> Ajit Choudhary</span>
+        <span><strong>प्रकाशन:</strong> The Law Gazette</span>
+        <span><strong>दिनांक:</strong> 04 दिसंबर 2026</span>
+      </div>
+
+      <div class="case-coram-box" data-searchable>
+        <p><strong>आदेश पारित करने वाले न्यायाधीश / पीठ (Judge / Coram):</strong> Hon'ble Justice D. K. Saxena (संदर्भ प्रारूप — संबंधित आदेश-प्रति के अनुसार वास्तविक न्यायाधीश/पीठ का नाम दर्ज करें)</p>
+        <p><strong>पक्षकार (Parties):</strong> याची / वरिष्ठ नागरिक (Petitioner): <strong>Harish Chandra Verma</strong> बनाम प्रत्यर्थीगण (Respondents): <strong>State of Uttar Pradesh &amp; Family Respondents</strong></p>
+        <p><strong>संवैधानिक व विधिक संदर्भ:</strong> संविधान का <strong>अनुच्छेद 21</strong> (सम्मानजनक जीवन व आश्रय का संरक्षण) तथा वरिष्ठ नागरिकों के भरण-पोषण व सुरक्षित आवास से जुड़े न्यायिक सिद्धांत।</p>
+      </div>
+
+      <section class="content-section" id="section-1" data-tags="maintenance" data-searchable>
+        <h2>खंड 1: अनुच्छेद 21, गरिमापूर्ण जीवन और भरण-पोषण का सिद्धांत</h2>
+        <p>
+          वरिष्ठ नागरिकों के अधिकारों से जुड़े मामलों में न्यायिक पीठ यह देखती है कि बुजुर्ग माता-पिता या वरिष्ठ नागरिक को सम्मान, सुरक्षा और आजीविका का समुचित सहारा मिले। संविधान का <strong>अनुच्छेद 21</strong> केवल जीवित रहने तक सीमित नहीं है, बल्कि सम्मानजनक जीवन और बुनियादी आवश्यकताओं की पूर्ति से भी जुड़ा है।
+        </p>
+        <ul class="point-list">
+          <li><strong>सम्मान व सुरक्षा का अधिकार:</strong> उम्र के इस पड़ाव में आर्थिक व पारिवारिक सहायता का प्रश्न मानवीय गरिमा से जुड़ा होता है।</li>
+          <li><strong>आवश्यकता व आय का आकलन:</strong> वरिष्ठ नागरिक की चिकित्सा, भोजन, दवाइयों व दैनिक जरूरतों के साथ-साथ संबंधित पक्षों की स्थिति का परीक्षण किया जाता है।</li>
+        </ul>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="विधिक पुस्तकों व संवैधानिक सिद्धांतों का अध्ययन"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>संवैधानिक प्रावधानों व वरिष्ठ नागरिक कल्याण के सिद्धांतों का संदर्भ — The Law Gazette</figcaption>
+        </figure>
+        <div class="section-tags">
+          <span class="tag-pill">#SeniorCitizen</span>
+          <span class="tag-pill">#Article21</span>
+          <span class="tag-pill">#Maintenance</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-2" data-tags="residence maintenance" data-searchable>
+        <h2>खंड 2: शांतिपूर्ण आवास अधिकार, पक्षकार और न्यायिक परीक्षण</h2>
+        <p>
+          आवास व कब्ज़े से जुड़े विवादों में याचिकाकर्ता (<strong>Harish Chandra Verma</strong>) तथा प्रत्यर्थी पक्षों द्वारा प्रस्तुत अभिलेखों, पारिवारिक परिस्थितियों और पूर्व आदेशों के आधार पर विचार किया जाता है।
+        </p>
+        <ul class="point-list">
+          <li><strong>शांतिपूर्ण निवास की सुरक्षा:</strong> जहाँ वरिष्ठ नागरिक अपने आवास या संपत्ति में शांतिपूर्वक रह रहे हों, वहाँ उत्पीड़न या अनुचित हस्तक्षेप से बचाव के पहलुओं पर विचार होता है।</li>
+          <li><strong>अभिलेखों व साक्ष्यों का क्रम:</strong> संपत्ति/आवास से जुड़े दस्तावेज, पहचान व आयु प्रमाण और पूर्व आवेदनों/आदेशों की प्रतियां स्पष्ट होनी चाहिए।</li>
+          <li><strong>तथ्यात्मक संतुलन:</strong> प्रत्येक पक्ष के कथन और रिकॉर्ड पर उपलब्ध सामग्री का परीक्षण निष्पक्ष रूप से किया जाता है।</li>
+        </ul>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="दस्तावेजों व फाइल की व्यवस्थित समीक्षा"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>आवेदन, आदेश-प्रति व सहायक दस्तावेजों की जांच — The Law Gazette</figcaption>
+        </figure>
+        <div class="section-tags">
+          <span class="tag-pill">#ResidenceRights</span>
+          <span class="tag-pill">#PartiesAndCoram</span>
+          <span class="tag-pill">#TheLawGazette</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-3" data-tags="summary" data-searchable>
+        <h2>खंड 3: मुख्य बिंदुओं की त्वरित संदर्भ तालिका (Quick Reference)</h2>
+        <p>
+          लेख के प्रमुख पहलुओं को सरल रूप में देखने के लिए नीचे संदर्भ तालिका दी गई है:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>मुख्य बिंदु</th>
+                <th>विधिक व व्यावहारिक महत्व</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>अनुच्छेद 21 व सम्मान</strong></td>
+                <td>वरिष्ठ नागरिक के गरिमापूर्ण जीवन, स्वास्थ्य व आश्रय से जुड़ा आधार</td>
+              </tr>
+              <tr>
+                <td><strong>भरण-पोषण व आवास</strong></td>
+                <td>दैनिक जरूरतों, चिकित्सा व शांतिपूर्ण निवास की सुरक्षा से जुड़े प्रश्न</td>
+              </tr>
+              <tr>
+                <td><strong>पक्षकार व आदेश विवरण</strong></td>
+                <td>न्यायाधीश, पक्षकारों के नाम, वाद संख्या व आदेश तिथि का सही रिकॉर्ड</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="section-tags">
+          <span class="tag-pill">#QuickReference</span>
+          <span class="tag-pill">#SeniorCitizen</span>
+          <span class="tag-pill">#JudicialPrinciples</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-4" data-tags="checklist residence" data-searchable>
+        <h2>खंड 4: अतिरिक्त व्यावहारिक मार्गदर्शन व सावधानी</h2>
+        <p>
+          किसी भी मामले की तैयारी और रिकॉर्ड संधारण के लिए ये व्यावहारिक बिंदु उपयोगी रहते हैं:
+        </p>
+        <ul class="point-list">
+          <li>वरिष्ठ नागरिक के आयु प्रमाण, पहचान पत्र, चिकित्सा पर्चे/बिल और आवास/संपत्ति से जुड़े दस्तावेज सुरक्षित रखें।</li>
+          <li>न्यायाधीश का नाम, पक्षकारों की सही वर्तनी, वाद संख्या और आदेश की तिथि स्पष्ट रूप से दर्ज करें।</li>
+          <li>सुनवाई की अगली तिथि, निर्देशों और प्रतियों का नियमित रिकॉर्ड बनाएं।</li>
+        </ul>
+        <div class="section-tags">
+          <span class="tag-pill">#PracticalChecklist</span>
+          <span class="tag-pill">#Documentation</span>
+          <span class="tag-pill">#Article21</span>
+        </div>
+      </section>
+
+      <div id="emptyMatch" class="empty-msg">
+        इस खोज शब्द या टैग से मेल खाने वाला कोई खंड नहीं मिला। कृपया दूसरा शब्द/टैग लिखें या "रीसेट" दबाएं।
+      </div>
+
+      <div class="share-box">
+        <div>
+          <strong>The Law Gazette</strong> — नियमित कानूनी लेखों व अपडेट्स के लिए विज़िट करें: <strong>thelawgazette.in</strong>
+        </div>
+        <a
+          class="btn-ui btn-wa"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://api.whatsapp.com/send?text=The%20Law%20Gazette%20%E2%80%94%20%E0%A4%B5%E0%A4%B0%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%20%E0%A4%A8%E0%A4%BE%E0%A4%97%E0%A4%B0%E0%A4%BF%E0%A4%95%20%E0%A4%AD%E0%A4%B0%E0%A4%A3-%E0%A4%AA%E0%A5%8B%E0%A4%B7%E0%A4%A3%2C%20%E0%A4%86%E0%A4%B5%E0%A4%BE%E0%A4%B8%20%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3%20%E0%A4%B5%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%87%E0%A4%A6%2021%3A%20https%3A%2F%2Fthelawgazette.in%2Fjudgments%2Fsenior-citizen-maintenance-residence-hc.html"
+        >
+          WhatsApp पर शेयर करें
+        </a>
+      </div>
+
+      <p class="disclaimer-text">
+        अस्वीकरण: यह सामग्री केवल सामान्य कानूनी जागरूकता और शैक्षणिक जानकारी के उद्देश्य से प्रस्तुत की गई है; यह औपचारिक विधिक परामर्श नहीं है। — The Law Gazette
+      </p>
+
+      <!-- Final Author Block: Name + Photo -->
+      <footer class="author-box" aria-label="Author Details">
+        <img
+          src="../author.jpg"
+          alt="Ajit Choudhary"
+          class="author-img"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2274%22 height=%2274%22 viewBox=%220 0 74 74%22><rect width=%2274%22 height=%2274%22 fill=%22%230f2342%22/><text x=%2237%22 y=%2244%22 font-size=%2224%22 font-family=%22sans-serif%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>AC</text></svg>';"
+        />
+        <div class="author-info">
+          <div class="tag">लेखक / Author</div>
+          <div class="name">Ajit Choudhary</div>
+          <div class="site">The Law Gazette • thelawgazette.in</div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById("searchInput");
+      const resetBtn = document.getElementById("resetBtn");
+      const fontBtn = document.getElementById("fontBtn");
+      const printBtn = document.getElementById("printBtn");
+      const chips = document.querySelectorAll("#filterChips .chip");
+      const sections = document.querySelectorAll("#judgmentArticle .content-section");
+      const statusMsg = document.getElementById("statusMsg");
+      const emptyMatch = document.getElementById("emptyMatch");
+      const progressBar = document.getElementById("progressBar");
+
+      const searchTargets = Array.from(document.querySelectorAll("[data-searchable]"));
+      const snapshotMap = new Map();
+      searchTargets.forEach((el) => snapshotMap.set(el, el.innerHTML));
+
+      let activeTag = "all";
+      let largeFont = false;
+
+      function escapeRegExp(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+
+      function applySearchAndFilter() {
+        const raw = searchInput.value.trim();
+        const lower = raw.toLowerCase();
+
+        searchTargets.forEach((el) => {
+          el.innerHTML = snapshotMap.get(el);
+        });
+
+        let shown = 0;
+
+        sections.forEach((sec) => {
+          const tags = (sec.getAttribute("data-tags") || "").split(/\s+/);
+          const tagOk = activeTag === "all" || tags.includes(activeTag);
+          const textOk = !lower || sec.textContent.toLowerCase().includes(lower);
+
+          if (tagOk && textOk) {
+            sec.style.display = "";
+            shown++;
+
+            if (raw) {
+              const regex = new RegExp(`(${escapeRegExp(raw)})`, "gi");
+              sec.querySelectorAll("p, li, td, figcaption, .tag-pill").forEach((node) => {
+                const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+                const textNodes = [];
+                let current;
+                while ((current = walker.nextNode())) {
+                  if (current.nodeValue.trim() && current.parentNode.tagName !== "MARK") {
+                    textNodes.push(current);
+                  }
+                }
+                textNodes.forEach((tNode) => {
+                  if (tNode.nodeValue.toLowerCase().includes(lower)) {
+                    const span = document.createElement("span");
+                    span.innerHTML = tNode.nodeValue.replace(regex, "<mark>$1</mark>");
+                    tNode.parentNode.replaceChild(span, tNode);
+                  }
+                });
+              });
+            }
+          } else {
+            sec.style.display = "none";
+          }
+        });
+
+        emptyMatch.style.display = shown === 0 ? "block" : "none";
+
+        if (raw && activeTag !== "all") {
+          statusMsg.textContent = `"${raw}" और चुने गए फ़िल्टर पर ${shown} खंड मिले।`;
+        } else if (raw) {
+          statusMsg.textContent = `"${raw}" के लिए ${shown} खंड मिले।`;
+        } else if (activeTag !== "all") {
+          statusMsg.textContent = `चुने गए विषय पर ${shown} खंड दिख रहे हैं।`;
+        } else {
+          statusMsg.textContent = `सभी ${sections.length} खंड प्रदर्शित हैं। किसी भी शब्द या टैग से तुरंत खोजें।`;
+        }
+      }
+
+      searchInput.addEventListener("input", applySearchAndFilter);
+
+      resetBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        activeTag = "all";
+        chips.forEach((c) => c.classList.remove("active"));
+        document.querySelector('#filterChips .chip[data-tag="all"]').classList.add("active");
+        applySearchAndFilter();
+      });
+
+      chips.forEach((chip) => {
+        chip.addEventListener("click", function () {
+          chips.forEach((c) => c.classList.remove("active"));
+          this.classList.add("active");
+          activeTag = this.getAttribute("data-tag");
+          applySearchAndFilter();
+        });
+      });
+
+      fontBtn.addEventListener("click", function () {
+        largeFont = !largeFont;
+        document.body.style.fontSize = largeFont ? "18px" : "16px";
+      });
+
+      printBtn.addEventListener("click", function () {
+        window.print();
+      });
+
+      window.addEventListener("scroll", function () {
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+        progressBar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+      });
+    })();
+  </script>
+</body>
+</html>
