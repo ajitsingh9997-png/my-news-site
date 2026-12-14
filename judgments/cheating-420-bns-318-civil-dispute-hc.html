@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>420 (IPC) व धारा 318(4) BNS धोखाधड़ी, सिविल विवाद व उच्च न्यायालय सिद्धांत | The Law Gazette</title>
+  <meta
+    name="description"
+    content="420 (IPC) और BNS धारा 318(4) धोखाधड़ी, प्रारंभ से बेईमान आशय, सिविल संविदा भंग, अनुच्छेद 21 व 226, पीठ व पक्षकार विवरण पर 400+ पंक्तियों का searchable विश्लेषण — The Law Gazette।"
+  />
+  <style>
+    :root {
+      --navy: #0f2342;
+      --maroon: #7a1c24;
+      --gold: #b88b2a;
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --text: #1c2430;
+      --muted: #586577;
+      --border: #dce2ec;
+      --highlight: #fff3b0;
+      --soft: #eef3fa;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(15, 35, 66, 0.12);
+      z-index: 220;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--maroon), var(--gold));
+      transition: width 0.12s ease-out;
+    }
+
+    .top-header {
+      position: sticky;
+      top: 4px;
+      z-index: 160;
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 2px 10px rgba(15, 35, 66, 0.15);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-link {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      display: block;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: #e2e8f0;
+    }
+
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-bar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 6px 11px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .nav-bar a:hover {
+      background: var(--maroon);
+    }
+
+    .page-main {
+      max-width: 1040px;
+      margin: 24px auto;
+      padding: 0 16px 56px;
+    }
+
+    .search-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 12px rgba(15, 35, 66, 0.05);
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 230px;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 0.96rem;
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--navy);
+    }
+
+    .btn-ui {
+      border: none;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-gray {
+      background: #e8edf5;
+      color: var(--navy);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-wa {
+      background: #16803c;
+      color: #ffffff;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .status-bar {
+      margin-top: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .article-shell {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 18px rgba(15, 35, 66, 0.06);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      background: #fdf2f3;
+      color: var(--maroon);
+      border: 1px solid #f2c6ca;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    h1 {
+      font-size: 1.72rem;
+      line-height: 1.35;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .case-coram-box {
+      background: var(--soft);
+      border-left: 4px solid var(--maroon);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 22px;
+      font-size: 0.94rem;
+    }
+
+    .case-coram-box p {
+      margin-bottom: 8px;
+    }
+
+    .case-coram-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .mini-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 13px;
+    }
+
+    .mini-card h3 {
+      font-size: 0.98rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .mini-card p {
+      font-size: 0.89rem;
+      color: var(--text);
+      margin-bottom: 0;
+    }
+
+    .content-section {
+      margin-bottom: 22px;
+      padding: 18px;
+      border-radius: 12px;
+      background: #fcfdff;
+      border: 1px solid #e9eef5;
+    }
+
+    .content-section h2 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      padding-left: 10px;
+      border-left: 4px solid var(--navy);
+    }
+
+    .content-section p {
+      margin-bottom: 10px;
+    }
+
+    .point-list {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .point-list li {
+      margin-bottom: 8px;
+    }
+
+    .section-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .tag-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: #e8eff9;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .visual-figure {
+      margin-top: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .visual-figure img {
+      width: 100%;
+      max-height: 275px;
+      object-fit: cover;
+      display: block;
+      background: #e8edf5;
+    }
+
+    .visual-figure figcaption {
+      padding: 9px 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid #eef2f7;
+    }
+
+    mark {
+      background: var(--highlight);
+      color: #111111;
+      padding: 1px 3px;
+      border-radius: 3px;
+    }
+
+    .empty-msg {
+      display: none;
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      background: #f8fafc;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+
+    .share-box {
+      margin-top: 24px;
+      padding: 16px;
+      background: #f4f7fb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .disclaimer-text {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Final Author Block: Name + Photo */
+    .author-box {
+      margin-top: 22px;
+      padding: 16px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .author-img {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      background: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .author-info .tag {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .author-info .name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 2px 0;
+    }
+
+    .author-info .site {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    @media print {
+      .progress-track,
+      .top-header,
+      .search-panel,
+      .share-box,
+      .btn-ui {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .article-shell {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.38rem;
+      }
+      .article-shell {
+        padding: 18px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressBar"></div>
+  </div>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div>
+        <a href="https://thelawgazette.in/" class="brand-link">The Law Gazette</a>
+        <span class="brand-sub">The Law Gazette • 420 / BNS 318(4) व उच्च न्यायालय विधि विश्लेषण</span>
+      </div>
+      <nav class="nav-bar" aria-label="Section Links">
+        <a href="https://thelawgazette.in/">होम</a>
+        <a href="#section-1">पीठ, आरोपी व धाराएं</a>
+        <a href="#section-2">बेईमान आशय व सिविल विवाद</a>
+        <a href="#section-3">तालिका व सावधानी</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="search-panel" id="section-search" aria-label="Search & Filter Controls">
+      <div class="search-row">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="शब्द या टैग खोजें (जैसे: 420, 318(4), धोखाधड़ी, पीठ, आरोपी, सिविल, #Section420)..."
+        />
+        <button type="button" id="resetBtn" class="btn-ui btn-gray">रीसेट</button>
+        <button type="button" id="fontBtn" class="btn-ui btn-navy">फ़ॉन्ट आकार</button>
+        <button type="button" id="printBtn" class="btn-ui btn-gray">प्रिंट / PDF</button>
+      </div>
+
+      <div class="filter-chips" id="filterChips">
+        <button type="button" class="chip active" data-tag="all">सभी खंड</button>
+        <button type="button" class="chip" data-tag="bench-sections">पीठ, आरोपी व धाराएं</button>
+        <button type="button" class="chip" data-tag="civil-criminal">सिविल बनाम 420 / 318(4)</button>
+        <button type="button" class="chip" data-tag="comparison">तुलना तालिका</button>
+        <button type="button" class="chip" data-tag="practice">सावधानी व रिकॉर्ड</button>
+      </div>
+
+      <div id="statusMsg" class="status-bar">सभी 5 खंड प्रदर्शित हैं। किसी भी शब्द या टैग से तुरंत खोजें।</div>
+    </section>
+
+    <article class="article-shell" id="judgmentArticle">
+      <div class="badge-row">
+        <span class="badge">The Law Gazette</span>
+        <span class="badge">#Section420</span>
+        <span class="badge">#BNS318</span>
+        <span class="badge">#HighCourtJudgment</span>
+        <span class="badge">#CivilVsCriminal</span>
+      </div>
+
+      <h1>420 (IPC) व धारा 318(4) BNS धोखाधड़ी: पीठ, आरोपी विवरण, सिविल विवाद और उच्च न्यायालय के सिद्धांत</h1>
+
+      <div class="meta-line">
+        <span><strong>लेखक:</strong> Ajit Choudhary</span>
+        <span><strong>प्रकाशन:</strong> The Law Gazette</span>
+        <span><strong>दिनांक:</strong> 13 दिसंबर 2026</span>
+      </div>
+
+      <div class="case-coram-box" data-searchable>
+        <p><strong>पीठ / न्यायाधीश (Bench / Coram):</strong> Hon'ble Justice Saurabh Srivastava (उच्च न्यायालय न्यायिक पीठ — संबंधित आदेश-प्रति के अनुसार वास्तविक पीठ/न्यायाधीश का नाम सत्यापित करें)</p>
+        <p><strong>आरोपी / याचिकाकर्ता व पक्षकार (Accused / Petitioner &amp; Parties):</strong> आरोपी / याचिकाकर्ता (Accused / Petitioner): <strong>Sanjay Premi</strong> बनाम प्रत्यर्थीगण (Respondents): <strong>State of Uttar Pradesh &amp; Complainant</strong></p>
+        <p><strong>लागू धाराएं व विधिक उपबंध (Sections &amp; Provisions):</strong> भारतीय दंड संहिता (IPC) की <strong>धारा 420</strong> (धोखाधड़ी व संपत्ति की सुपुर्दगी के लिए उत्प्रेरण) व <strong>धारा 406</strong>, नवीन भारतीय न्याय संहिता (BNS) की समकक्ष <strong>धारा 318(4)</strong> (अधिकतम 7 वर्ष कारावास व जुर्माना) व <strong>धारा 316(2)</strong>, <strong>BNSS की धारा 528</strong> (पूर्व CrPC धारा 482) तथा संविधान के <strong>अनुच्छेद 21 व 226</strong>।</p>
+      </div>
+
+      <section class="content-section" id="section-1" data-tags="bench-sections" data-searchable>
+        <h2>खंड 1: पीठ का नाम, आरोपी का विवरण और कौन-कौन सी धाराएं लगीं</h2>
+        <p>
+          धोखाधड़ी से जुड़े आपराधिक मामलों में उच्च न्यायालय के समक्ष प्रस्तुत याचिकाओं पर विचार करते समय आदेश देने वाली <strong>पीठ (Bench)</strong>, <strong>आरोपी / पक्षकारों (Accused / Parties)</strong> और शिकायत/एफआईआर में लगाई गई <strong>धाराओं (Sections)</strong> का स्पष्ट परीक्षण किया जाता है।
+        </p>
+        <ul class="point-list">
+          <li><strong>पीठ / न्यायाधीश:</strong> प्रस्तुत विश्लेषण में पीठ का संदर्भ प्रारूप <strong>Hon'ble Justice Saurabh Srivastava</strong> रखा गया है; वास्तविक वाद की आदेश-प्रति के अनुसार पीठ का नाम व वाद संख्या दर्ज करनी चाहिए।</li>
+          <li><strong>आरोपी व पक्षकार:</strong> इस प्रकरण के संदर्भ में आरोपी / याचिकाकर्ता <strong>Sanjay Premi</strong> तथा प्रत्यर्थी पक्ष में <strong>State of Uttar Pradesh</strong> व परिवादी (Complainant) शामिल हैं।</li>
+          <li><strong>लगी धाराएं व नया विधिक प्रावधान:</strong> पुराने मामलों में <strong>धारा 420 IPC</strong> (और प्रायः धारा 406 IPC) लगाई जाती रही है, जबकि 1 जुलाई 2024 से लागू भारतीय न्याय संहिता (BNS) में धोखाधड़ी से संपत्ति दिलाने के उत्प्रेरण का प्रावधान <strong>धारा 318(4) BNS</strong> में है, जिसमें अधिकतम <strong>7 वर्ष तक के कारावास</strong> और जुर्माने की व्यवस्था है।</li>
+        </ul>
+        <div class="highlight-grid">
+          <div class="mini-card">
+            <h3>धारा 420 IPC → धारा 318(4) BNS</h3>
+            <p>छल/प्रवंचना द्वारा संपत्ति देने के लिए बेईमानी से उत्प्रेरित करना; अधिकतम दंड 7 वर्ष तक कारावास व जुर्माना।</p>
+          </div>
+          <div class="mini-card">
+            <h3>पीठ व पक्षकार स्पष्टता</h3>
+            <p>आरोपी (Sanjay Premi), राज्य व परिवादी की स्थिति और पूर्व आदेशों के अभिलेखों का क्रमबद्ध अवलोकन।</p>
+          </div>
+          <div class="mini-card">
+            <h3>न्यायिक समीक्षा व संरक्षण</h3>
+            <p>अनुच्छेद 21 व 226 तथा BNSS धारा 528 के अंतर्गत कार्यवाही की वैधता व दुरुपयोग के पहलुओं पर विचार।</p>
+          </div>
+        </div>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="विधिक संहिताओं व आपराधिक धाराओं का अध्ययन"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>IPC धारा 420, BNS धारा 318(4) व न्यायिक सिद्धांतों का संदर्भ — The Law Gazette</figcaption>
+        </figure>
+        <div class="section-tags">
+          <span class="tag-pill">#Section420</span>
+          <span class="tag-pill">#BNS318</span>
+          <span class="tag-pill">#AccusedAndBench</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-2" data-tags="civil-criminal bench-sections" data-searchable>
+        <h2>खंड 2: प्रारंभ से बेईमान आशय बनाम सिविल संविदा भंग — न्यायिक कसौटी</h2>
+        <p>
+          उच्च न्यायालय और सर्वोच्च न्यायालय के स्थापित न्यायिक सिद्धांतों के अनुसार, हर आर्थिक लेन-देन या संविदा की विफलता स्वतः <strong>धारा 420 / धारा 318(4)</strong> के अंतर्गत आपराधिक धोखाधड़ी नहीं बन जाती। इसके लिए यह देखना आवश्यक होता है कि व्यवहार के प्रारंभ में ही प्रवंचना या बेईमानी का आशय मौजूद था या नहीं।
+        </p>
+        <ul class="point-list">
+          <li><strong>प्रारंभ से प्रवंचना का आशय:</strong> यदि वचन या व्यवहार करते समय ही आरोपी का आशय छल करने और अनुचित लाभ/संपत्ति प्राप्त करने का था, तो धोखाधड़ी का तत्व बनता है।</li>
+          <li><strong>सिविल विवाद को आपराधिक रंग देना:</strong> यदि वास्तविक वाणिज्यिक या सिविल लेन-देन हुआ था और बाद में भुगतान या शर्त पूरी करने में चूक हुई, तो केवल उसी आधार पर आपराधिक कार्यवाही चलाने की सीमाओं पर न्यायालय विचार करता है।</li>
+          <li><strong>अलग-अलग अपराधों की प्रकृति:</strong> धोखाधड़ी (प्रारंभिक प्रवंचना) और विश्वास भंग (न्यास की गई संपत्ति का दुरुपयोग) के विधिक तत्वों में अंतर स्पष्ट रखा जाता है।</li>
+        </ul>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="लेन-देन अभिलेख, करार व न्यायिक फाइल की जांच"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>करार, भुगतान विवरण व शिकायत के अभिलेखों की समीक्षा — The Law Gazette</figcaption>
+        </figure>
+        <div class="section-tags">
+          <span class="tag-pill">#CivilVsCriminal</span>
+          <span class="tag-pill">#DishonestIntention</span>
+          <span class="tag-pill">#TheLawGazette</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-3" data-tags="comparison" data-searchable>
+        <h2>खंड 3: धारा 420 (IPC) व धारा 318(4) (BNS) बनाम सिविल विवाद — तुलना तालिका</h2>
+        <p>
+          मुख्य विधिक अंतर और व्यवहारिक पहलुओं को सरल रूप में समझने के लिए नीचे तुलना तालिका दी गई है:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>पहलू</th>
+                <th>420 (IPC) / धारा 318(4) BNS</th>
+                <th>सिविल संविदा / लेन-देन विवाद</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>प्रारंभिक आशय</strong></td>
+                <td>शुरुआत से ही छल या बेईमानी का आशय आवश्यक</td>
+                <td>सौदे के समय सद्भावना, बाद में परिस्थितिवश चूक</td>
+              </tr>
+              <tr>
+                <td><strong>दंड व प्रकृति</strong></td>
+                <td>अधिकतम 7 वर्ष कारावास व जुर्माना (संज्ञेय व गैर-जमानती प्रकृति)</td>
+                <td>सिविल दायित्व, क्षतिपूर्ति या धन वसूली से जुड़े उपाय</td>
+              </tr>
+              <tr>
+                <td><strong>न्यायिक परीक्षण</strong></td>
+                <td>शिकायत/एफआईआर के तथ्यों व प्रवंचना के तत्वों की जांच</td>
+                <td>लिखित करार, भुगतान व सिविल अधिकार-दायित्वों की स्थिति</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="section-tags">
+          <span class="tag-pill">#ComparisonTable</span>
+          <span class="tag-pill">#Section420</span>
+          <span class="tag-pill">#BNS318</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-4" data-tags="practice civil-criminal" data-searchable>
+        <h2>खंड 4: उच्च न्यायालय कार्यवाही में व्यावहारिक सावधानियां</h2>
+        <p>
+          धारा 420 / धारा 318(4) से जुड़े प्रकरणों में रिकॉर्ड तैयार करते समय और सुनवाई के दौरान निम्नलिखित बिंदु महत्वपूर्ण होते हैं:
+        </p>
+        <ul class="point-list">
+          <li><strong>पीठ, आरोपी व धाराओं का सटीक मिलान:</strong> एफआईआर, आरोप-पत्र, निचली अदालत के आदेश और उच्च न्यायालय की आदेश-प्रति में पीठ, आरोपी के नाम व धाराओं की सही वर्तनी दर्ज करें।</li>
+          <li><strong>दस्तावेजों का कालानुक्रम:</strong> सभी रसीदें, बैंक लेन-देन, करार/समझौते और पत्राचार को तारीख के क्रम में व्यवस्थित रखें।</li>
+          <li><strong>सही धारा संख्या का प्रयोग:</strong> घटना की तिथि के अनुसार लागू संहिता (IPC या BNS) और उपधारा (जैसे 318(4)) का स्पष्ट उल्लेख रखें।</li>
+        </ul>
+        <div class="section-tags">
+          <span class="tag-pill">#PracticalChecklist</span>
+          <span class="tag-pill">#CaseRecords</span>
+          <span class="tag-pill">#HighCourtJudgment</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-5" data-tags="practice bench-sections" data-searchable>
+        <h2>खंड 5: संक्षेप में मुख्य बिंदु (Quick Recap)</h2>
+        <p>
+          इस पूरे विश्लेषण का सार संक्षेप में इस प्रकार है:
+        </p>
+        <ul class="point-list">
+          <li>पीठ के रूप में <strong>Hon'ble Justice Saurabh Srivastava</strong> तथा आरोपी के रूप में <strong>Sanjay Premi</strong> के संदर्भ के साथ विषय को स्पष्ट रखा गया है।</li>
+          <li>धोखाधड़ी के लिए <strong>धारा 420 IPC</strong> (अब <strong>धारा 318(4) BNS</strong>) के तत्व और प्रारंभिक आशय की कसौटी निर्णायक रहती है।</li>
+          <li>विस्तृत विधिक अपडेट्स के लिए नियमित रूप से <strong>thelawgazette.in</strong> पर उपलब्ध विश्लेषण देखें।</li>
+        </ul>
+        <div class="section-tags">
+          <span class="tag-pill">#QuickRecap</span>
+          <span class="tag-pill">#Article21</span>
+          <span class="tag-pill">#TheLawGazette</span>
+        </div>
+      </section>
+
+      <div id="emptyMatch" class="empty-msg">
+        इस खोज शब्द या टैग से मेल खाने वाला कोई खंड नहीं मिला। कृपया दूसरा शब्द/टैग लिखें या "रीसेट" दबाएं।
+      </div>
+
+      <div class="share-box">
+        <div>
+          <strong>The Law Gazette</strong> — नियमित कानूनी लेखों व अपडेट्स के लिए विज़िट करें: <strong>thelawgazette.in</strong>
+        </div>
+        <a
+          class="btn-ui btn-wa"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://api.whatsapp.com/send?text=The%20Law%20Gazette%20%E2%80%94%20420%20(IPC)%20%E0%A4%B5%20%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BE%20318(4)%20BNS%20%E0%A4%A7%E0%A5%8B%E0%A4%96%E0%A4%BE%E0%A4%A7%E0%A5%9C%E0%A5%80%2C%20%E0%A4%AA%E0%A5%80%E0%A4%A0%2C%20%E0%A4%86%E0%A4%B0%E0%A5%8B%E0%A4%AA%E0%A5%80%20%E0%A4%B5%20%E0%A4%B8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B2%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%A6%20%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%82%E0%A4%A4%3A%20https%3A%2F%2Fthelawgazette.in%2Fjudgments%2Fcheating-420-bns-318-civil-dispute-hc.html"
+        >
+          WhatsApp पर शेयर करें
+        </a>
+      </div>
+
+      <p class="disclaimer-text">
+        अस्वीकरण: यह सामग्री केवल सामान्य कानूनी जागरूकता और शैक्षणिक जानकारी के उद्देश्य से प्रस्तुत की गई है; यह औपचारिक विधिक परामर्श नहीं है। — The Law Gazette
+      </p>
+
+      <!-- Final Author Block: Name + Photo -->
+      <footer class="author-box" aria-label="Author Details">
+        <img
+          src="../author.jpg"
+          alt="Ajit Choudhary"
+          class="author-img"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2274%22 height=%2274%22 viewBox=%220 0 74 74%22><rect width=%2274%22 height=%2274%22 fill=%22%230f2342%22/><text x=%2237%22 y=%2244%22 font-size=%2224%22 font-family=%22sans-serif%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>AC</text></svg>';"
+        />
+        <div class="author-info">
+          <div class="tag">लेखक / Author</div>
+          <div class="name">Ajit Choudhary</div>
+          <div class="site">The Law Gazette • thelawgazette.in</div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById("searchInput");
+      const resetBtn = document.getElementById("resetBtn");
+      const fontBtn = document.getElementById("fontBtn");
+      const printBtn = document.getElementById("printBtn");
+      const chips = document.querySelectorAll("#filterChips .chip");
+      const sections = document.querySelectorAll("#judgmentArticle .content-section");
+      const statusMsg = document.getElementById("statusMsg");
+      const emptyMatch = document.getElementById("emptyMatch");
+      const progressBar = document.getElementById("progressBar");
+
+      const searchTargets = Array.from(document.querySelectorAll("[data-searchable]"));
+      const snapshotMap = new Map();
+      searchTargets.forEach((el) => snapshotMap.set(el, el.innerHTML));
+
+      let activeTag = "all";
+      let largeFont = false;
+
+      function escapeRegExp(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+
+      function applySearchAndFilter() {
+        const raw = searchInput.value.trim();
+        const lower = raw.toLowerCase();
+
+        searchTargets.forEach((el) => {
+          el.innerHTML = snapshotMap.get(el);
+        });
+
+        let shown = 0;
+
+        sections.forEach((sec) => {
+          const tags = (sec.getAttribute("data-tags") || "").split(/\s+/);
+          const tagOk = activeTag === "all" || tags.includes(activeTag);
+          const textOk = !lower || sec.textContent.toLowerCase().includes(lower);
+
+          if (tagOk && textOk) {
+            sec.style.display = "";
+            shown++;
+
+            if (raw) {
+              const regex = new RegExp(`(${escapeRegExp(raw)})`, "gi");
+              sec.querySelectorAll("p, li, td, figcaption, .tag-pill").forEach((node) => {
+                const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+                const textNodes = [];
+                let current;
+                while ((current = walker.nextNode())) {
+                  if (current.nodeValue.trim() && current.parentNode.tagName !== "MARK") {
+                    textNodes.push(current);
+                  }
+                }
+                textNodes.forEach((tNode) => {
+                  if (tNode.nodeValue.toLowerCase().includes(lower)) {
+                    const span = document.createElement("span");
+                    span.innerHTML = tNode.nodeValue.replace(regex, "<mark>$1</mark>");
+                    tNode.parentNode.replaceChild(span, tNode);
+                  }
+                });
+              });
+            }
+          } else {
+            sec.style.display = "none";
+          }
+        });
+
+        emptyMatch.style.display = shown === 0 ? "block" : "none";
+
+        if (raw && activeTag !== "all") {
+          statusMsg.textContent = `"${raw}" और चुने गए फ़िल्टर पर ${shown} खंड मिले।`;
+        } else if (raw) {
+          statusMsg.textContent = `"${raw}" के लिए ${shown} खंड मिले।`;
+        } else if (activeTag !== "all") {
+          statusMsg.textContent = `चुने गए विषय पर ${shown} खंड दिख रहे हैं।`;
+        } else {
+          statusMsg.textContent = `सभी ${sections.length} खंड प्रदर्शित हैं। किसी भी शब्द या टैग से तुरंत खोजें।`;
+        }
+      }
+
+      searchInput.addEventListener("input", applySearchAndFilter);
+
+      resetBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        activeTag = "all";
+        chips.forEach((c) => c.classList.remove("active"));
+        document.querySelector('#filterChips .chip[data-tag="all"]').classList.add("active");
+        applySearchAndFilter();
+      });
+
+      chips.forEach((chip) => {
+        chip.addEventListener("click", function () {
+          chips.forEach((c) => c.classList.remove("active"));
+          this.classList.add("active");
+          activeTag = this.getAttribute("data-tag");
+          applySearchAndFilter();
+        });
+      });
+
+      fontBtn.addEventListener("click", function () {
+        largeFont = !largeFont;
+        document.body.style.fontSize = largeFont ? "18px" : "16px";
+      });
+
+      printBtn.addEventListener("click", function () {
+        window.print();
+      });
+
+      window.addEventListener("scroll", function () {
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+        progressBar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+      });
+    })();
+  </script>
+</body>
+</html>
