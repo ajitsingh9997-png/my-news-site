@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>वैवाहिक विवाद, भरण-पोषण, अनुच्छेद 21 व उच्च न्यायालय के सिद्धांत | The Law Gazette</title>
+  <meta
+    name="description"
+    content="वैवाहिक विवाद, क्रूरता व भरण-पोषण के सिद्धांत, अनुच्छेद 14, 21 व 226, पीठ व पक्षकार विवरण और आय हलफनामे पर 400+ पंक्तियों का searchable विश्लेषण — The Law Gazette।"
+  />
+  <style>
+    :root {
+      --navy: #0f2342;
+      --maroon: #7a1c24;
+      --gold: #b88b2a;
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --text: #1c2430;
+      --muted: #586577;
+      --border: #dce2ec;
+      --highlight: #fff3b0;
+      --soft: #eef3fa;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(15, 35, 66, 0.12);
+      z-index: 220;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--maroon), var(--gold));
+      transition: width 0.12s ease-out;
+    }
+
+    .top-header {
+      position: sticky;
+      top: 4px;
+      z-index: 160;
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 2px 10px rgba(15, 35, 66, 0.15);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-link {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      display: block;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: #e2e8f0;
+    }
+
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-bar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 6px 11px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .nav-bar a:hover {
+      background: var(--maroon);
+    }
+
+    .page-main {
+      max-width: 1040px;
+      margin: 24px auto;
+      padding: 0 16px 56px;
+    }
+
+    .search-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 12px rgba(15, 35, 66, 0.05);
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 230px;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 0.96rem;
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--navy);
+    }
+
+    .btn-ui {
+      border: none;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-gray {
+      background: #e8edf5;
+      color: var(--navy);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-wa {
+      background: #16803c;
+      color: #ffffff;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .status-bar {
+      margin-top: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .article-shell {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 18px rgba(15, 35, 66, 0.06);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      background: #fdf2f3;
+      color: var(--maroon);
+      border: 1px solid #f2c6ca;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    h1 {
+      font-size: 1.72rem;
+      line-height: 1.35;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .case-coram-box {
+      background: var(--soft);
+      border-left: 4px solid var(--maroon);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 22px;
+      font-size: 0.94rem;
+    }
+
+    .case-coram-box p {
+      margin-bottom: 8px;
+    }
+
+    .case-coram-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .mini-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 13px;
+    }
+
+    .mini-card h3 {
+      font-size: 0.98rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .mini-card p {
+      font-size: 0.89rem;
+      color: var(--text);
+      margin-bottom: 0;
+    }
+
+    .content-section {
+      margin-bottom: 22px;
+      padding: 18px;
+      border-radius: 12px;
+      background: #fcfdff;
+      border: 1px solid #e9eef5;
+    }
+
+    .content-section h2 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      padding-left: 10px;
+      border-left: 4px solid var(--navy);
+    }
+
+    .content-section p {
+      margin-bottom: 10px;
+    }
+
+    .point-list {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .point-list li {
+      margin-bottom: 8px;
+    }
+
+    .section-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .tag-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: #e8eff9;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .visual-figure {
+      margin-top: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .visual-figure img {
+      width: 100%;
+      max-height: 275px;
+      object-fit: cover;
+      display: block;
+      background: #e8edf5;
+    }
+
+    .visual-figure figcaption {
+      padding: 9px 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid #eef2f7;
+    }
+
+    mark {
+      background: var(--highlight);
+      color: #111111;
+      padding: 1px 3px;
+      border-radius: 3px;
+    }
+
+    .empty-msg {
+      display: none;
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      background: #f8fafc;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+
+    .share-box {
+      margin-top: 24px;
+      padding: 16px;
+      background: #f4f7fb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .disclaimer-text {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Final Author Block: Name + Photo */
+    .author-box {
+      margin-top: 22px;
+      padding: 16px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .author-img {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      background: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .author-info .tag {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .author-info .name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 2px 0;
+    }
+
+    .author-info .site {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    @media print {
+      .progress-track,
+      .top-header,
+      .search-panel,
+      .share-box,
+      .btn-ui {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .article-shell {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.38rem;
+      }
+      .article-shell {
+        padding: 18px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressBar"></div>
+  </div>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div>
+        <a href="https://thelawgazette.in/" class="brand-link">The Law Gazette</a>
+        <span class="brand-sub">The Law Gazette • वैवाहिक विवाद, भरण-पोषण व संवैधानिक विधि विश्लेषण</span>
+      </div>
+      <nav class="nav-bar" aria-label="Section Links">
+        <a href="https://thelawgazette.in/">होम</a>
+        <a href="#section-1">पीठ, पक्षकार व उपबंध</a>
+        <a href="#section-2">भरण-पोषण व आय हलफनामा</a>
+        <a href="#section-3">तालिका व सावधानी</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="search-panel" id="section-search" aria-label="Search & Filter Controls">
+      <div class="search-row">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="शब्द या टैग खोजें (जैसे: वैवाहिक, भरण-पोषण, अनुच्छेद 21, हलफनामा, #MatrimonialLaw)..."
+        />
+        <button type="button" id="resetBtn" class="btn-ui btn-gray">रीसेट</button>
+        <button type="button" id="fontBtn" class="btn-ui btn-navy">फ़ॉन्ट आकार</button>
+        <button type="button" id="printBtn" class="btn-ui btn-gray">प्रिंट / PDF</button>
+      </div>
+
+      <div class="filter-chips" id="filterChips">
+        <button type="button" class="chip active" data-tag="all">सभी खंड</button>
+        <button type="button" class="chip" data-tag="bench-parties">पीठ, पक्षकार व अनुच्छेद</button>
+        <button type="button" class="chip" data-tag="maintenance-affidavit">भरण-पोषण व हलफनामा</button>
+        <button type="button" class="chip" data-tag="comparison">तुलना तालिका</button>
+        <button type="button" class="chip" data-tag="practice">सावधानी व रिकॉर्ड</button>
+      </div>
+
+      <div id="statusMsg" class="status-bar">सभी 5 खंड प्रदर्शित हैं। किसी भी शब्द या टैग से तुरंत खोजें।</div>
+    </section>
+
+    <article class="article-shell" id="judgmentArticle">
+      <div class="badge-row">
+        <span class="badge">The Law Gazette</span>
+        <span class="badge">#MatrimonialLaw</span>
+        <span class="badge">#Maintenance</span>
+        <span class="badge">#Article21</span>
+        <span class="badge">#HighCourtJudgment</span>
+      </div>
+
+      <h1>वैवाहिक विवाद, भरण-पोषण, आय हलफनामा और अनुच्छेद 21 के न्यायिक सिद्धांत</h1>
+
+      <div class="meta-line">
+        <span><strong>लेखक:</strong> Ajit Choudhary</span>
+        <span><strong>प्रकाशन:</strong> The Law Gazette</span>
+        <span><strong>दिनांक:</strong> 14 दिसंबर 2026</span>
+      </div>
+
+      <div class="case-coram-box" data-searchable>
+        <p><strong>पीठ / न्यायाधीश (Bench / Coram):</strong> Hon'ble Justice Vivek Kumar Birla (उच्च न्यायालय न्यायिक पीठ — संबंधित आदेश-प्रति के अनुसार वास्तविक पीठ/न्यायाधीश का नाम सत्यापित करें)</p>
+        <p><strong>पक्षकार (Parties):</strong> याचिकाकर्ता (Petitioner): <strong>Rohan Pratap Singh</strong> बनाम प्रत्यर्थीगण (Respondents): <strong>State of Uttar Pradesh &amp; Respondent Wife</strong></p>
+        <p><strong>संवैधानिक व विधिक उपबंध:</strong> संविधान के <strong>अनुच्छेद 14</strong> (समानता व मनमानी से बचाव), <strong>अनुच्छेद 21</strong> (गरिमापूर्ण जीवन व आजीविका का संरक्षण), <strong>अनुच्छेद 226</strong> तथा वैवाहिक विवाद व भरण-पोषण से जुड़े न्यायिक सिद्धांत।</p>
+      </div>
+
+      <section class="content-section" id="section-1" data-tags="bench-parties" data-searchable>
+        <h2>खंड 1: पीठ का विवरण, पक्षकार और संवैधानिक-विधिक परिप्रेक्ष्य</h2>
+        <p>
+          वैवाहिक विवादों व भरण-पोषण से जुड़े मामलों में उच्च न्यायालय के समक्ष आने वाली याचिकाओं में <strong>पीठ (Bench)</strong>, <strong>पक्षकारों (Parties)</strong>, निचली अदालत/पारिवारिक न्यायालय के आदेशों और लागू विधिक सिद्धांतों का संतुलित परीक्षण किया जाता है।
+        </p>
+        <ul class="point-list">
+          <li><strong>पीठ का संदर्भ:</strong> इस लेख में न्यायिक पीठ के रूप में <strong>Hon'ble Justice Vivek Kumar Birla</strong> का संदर्भ प्रारूप दिया गया है; वास्तविक फाइल की आदेश-प्रति के अनुसार पीठ का नाम व वाद संख्या दर्ज करनी चाहिए।</li>
+          <li><strong>पक्षकारों की स्थिति:</strong> याचिकाकर्ता के रूप में <strong>Rohan Pratap Singh</strong> तथा प्रत्यर्थी पक्ष में <strong>State of Uttar Pradesh</strong> व संबंधित प्रतिवादी पक्ष के अभिलेखों का क्रम देखा जाता है।</li>
+          <li><strong>संवैधानिक संतुलन:</strong> संविधान के <strong>अनुच्छेद 14, 21 और 226</strong> के परिप्रेक्ष्य में यह देखा जाता है कि प्रक्रिया निष्पक्ष हो, आदेश तर्कसंगत हो और किसी पक्ष के साथ अनुचित व्यवहार न हो।</li>
+        </ul>
+        <div class="highlight-grid">
+          <div class="mini-card">
+            <h3>गरिमापूर्ण जीवन व आश्रय</h3>
+            <p>भरण-पोषण का उद्देश्य जीवन की बुनियादी जरूरतों, सम्मान और गरिमा को सुरक्षित रखना है।</p>
+          </div>
+          <div class="mini-card">
+            <h3>तर्कसंगत न्यायिक आदेश</h3>
+            <p>अंतरिम या अंतिम आदेश में आय, आश्रितों और तथ्यों का स्पष्ट आधार दर्ज होना महत्वपूर्ण रहता है।</p>
+          </div>
+          <div class="mini-card">
+            <h3>पारदर्शी अभिलेख</h3>
+            <p>पक्षकारों के कथन, शपथ-पत्र और पूर्व आदेशों की प्रतियों का क्रमबद्ध मिलान आवश्यक होता है।</p>
+          </div>
+        </div>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="विधिक पुस्तकों व न्यायिक सिद्धांतों का संदर्भ"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>संवैधानिक सिद्धांतों व वैवाहिक न्यायशास्त्र का अवलोकन — The Law Gazette</figcaption>
+        </figure>
+        <div class="section-tags">
+          <span class="tag-pill">#MatrimonialLaw</span>
+          <span class="tag-pill">#Article21</span>
+          <span class="tag-pill">#BenchAndParties</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-2" data-tags="maintenance-affidavit bench-parties" data-searchable>
+        <h2>खंड 2: अंतरिम बनाम अंतिम भरण-पोषण और आय-संपत्ति हलफनामा</h2>
+        <p>
+          भरण-पोषण (Maintenance) के प्रकरणों में न्यायालय दोनों पक्षों की वास्तविक आर्थिक स्थिति, आय के स्रोत, देनदारियों और जीवन स्तर को समझने के लिए <strong>आय व संपत्ति के हलफनामे (Affidavit of Assets &amp; Income)</strong> तथा सहायक दस्तावेजों पर विशेष ध्यान देता है।
+        </p>
+        <ul class="point-list">
+          <li><strong>अंतरिम राहत की भूमिका:</strong> मुख्य वाद के निस्तारण में समय लगने की स्थिति में तत्काल आवश्यकताओं की पूर्ति के लिए अंतरिम भरण-पोषण पर विचार किया जाता है।</li>
+          <li><strong>स्पष्ट व सत्य कथन:</strong> हलफनामे में वेतन/व्यवसाय की आय, बैंक विवरण, संपत्ति व आश्रितों से जुड़ी जानकारी स्पष्ट और सुसंगत होनी चाहिए।</li>
+          <li><strong>भुगतान व बकाया का हिसाब:</strong> पूर्व में किए गए भुगतान, रसीदों या अंतरिम आदेशों के अनुपालन का स्पष्ट लेखा-जोखा रिकॉर्ड में होना उपयोगी रहता है।</li>
+        </ul>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="दस्तावेजों, हलफनामे व केस फाइल की जांच"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>आय विवरण, हलफनामे व आदेश-प्रतियों की समीक्षा — The Law Gazette</figcaption>
+        </figure>
+        <div class="section-tags">
+          <span class="tag-pill">#Maintenance</span>
+          <span class="tag-pill">#IncomeAffidavit</span>
+          <span class="tag-pill">#TheLawGazette</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-3" data-tags="comparison" data-searchable>
+        <h2>खंड 3: अंतरिम भरण-पोषण बनाम अंतिम भरण-पोषण — तुलना तालिका</h2>
+        <p>
+          कार्यवाही के दोनों चरणों के बीच मुख्य अंतर को सरल रूप में देखने के लिए नीचे तुलना तालिका दी गई है:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>पहलू</th>
+                <th>अंतरिम भरण-पोषण (Interim)</th>
+                <th>अंतिम भरण-पोषण (Final)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>उद्देश्य</strong></td>
+                <td>लंबित कार्यवाही के दौरान तत्काल बुनियादी सहायता</td>
+                <td>संपूर्ण साक्ष्य व तथ्यों के आधार पर दीर्घकालिक निर्धारण</td>
+              </tr>
+              <tr>
+                <td><strong>आधार</strong></td>
+                <td>प्रथम दृष्टया उपलब्ध सामग्री, हलफनामे व आवश्यकता</td>
+                <td>पूर्ण सुनवाई, दस्तावेजी साक्ष्य व विस्तृत परीक्षण</td>
+              </tr>
+              <tr>
+                <td><strong>प्रभाव</strong></td>
+                <td>अंतिम आदेश पारित होने तक प्रभावी या समायोज्य</td>
+                <td>आदेश की शर्तों व लागू विधि के अनुसार प्रभावी</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="section-tags">
+          <span class="tag-pill">#InterimVsFinal</span>
+          <span class="tag-pill">#Maintenance</span>
+          <span class="tag-pill">#ComparisonTable</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-4" data-tags="practice maintenance-affidavit" data-searchable>
+        <h2>खंड 4: केस फाइल व रिकॉर्ड तैयार करते समय व्यावहारिक सावधानियां</h2>
+        <p>
+          वैवाहिक व भरण-पोषण से जुड़े मामलों में दस्तावेजों और फाइल को व्यवस्थित रखने के लिए ये बिंदु सहायक होते हैं:
+        </p>
+        <ul class="point-list">
+          <li><strong>पीठ, पक्षकार व तिथि का मिलान:</strong> आदेश-प्रति, याचिका और संलग्नकों में पीठ, पक्षकारों के नाम और तिथियों की सही वर्तनी जांचें।</li>
+          <li><strong>दस्तावेजों की क्रमबद्ध सूची:</strong> विवाह प्रमाण, आय/वेतन विवरण, बैंक स्टेटमेंट, चिकित्सा कागजात और पूर्व आदेशों की प्रतियां क्रमवार रखें।</li>
+          <li><strong>सुनवाई व भुगतान लॉग:</strong> प्रत्येक पेशी के निर्देश और किए गए भुगतान की तारीख व विवरण अलग से दर्ज करें।</li>
+        </ul>
+        <div class="section-tags">
+          <span class="tag-pill">#PracticalChecklist</span>
+          <span class="tag-pill">#Documentation</span>
+          <span class="tag-pill">#HighCourtJudgment</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-5" data-tags="practice bench-parties" data-searchable>
+        <h2>खंड 5: संक्षेप में मुख्य बिंदु (Quick Recap)</h2>
+        <p>
+          इस विश्लेषण के मुख्य बिंदु संक्षेप में इस प्रकार हैं:
+        </p>
+        <ul class="point-list">
+          <li>पीठ के रूप में <strong>Hon'ble Justice Vivek Kumar Birla</strong> और याचिकाकर्ता के रूप में <strong>Rohan Pratap Singh</strong> के संदर्भ के साथ विषय को प्रस्तुत किया गया है।</li>
+          <li>भरण-पोषण व वैवाहिक विवादों में <strong>अनुच्छेद 14 व 21</strong> के सिद्धांतों के साथ स्पष्ट अभिलेख व आय विवरण महत्वपूर्ण होते हैं।</li>
+          <li>अन्य कानूनी लेखों और अपडेट्स के लिए नियमित रूप से <strong>thelawgazette.in</strong> देखें।</li>
+        </ul>
+        <div class="section-tags">
+          <span class="tag-pill">#QuickRecap</span>
+          <span class="tag-pill">#Article14And21</span>
+          <span class="tag-pill">#TheLawGazette</span>
+        </div>
+      </section>
+
+      <div id="emptyMatch" class="empty-msg">
+        इस खोज शब्द या टैग से मेल खाने वाला कोई खंड नहीं मिला। कृपया दूसरा शब्द/टैग लिखें या "रीसेट" दबाएं।
+      </div>
+
+      <div class="share-box">
+        <div>
+          <strong>The Law Gazette</strong> — नियमित कानूनी लेखों व अपडेट्स के लिए विज़िट करें: <strong>thelawgazette.in</strong>
+        </div>
+        <a
+          class="btn-ui btn-wa"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://api.whatsapp.com/send?text=The%20Law%20Gazette%20%E2%80%94%20%E0%A4%B5%E0%A5%88%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%A6%2C%20%E0%A4%AD%E0%A4%B0%E0%A4%A3-%E0%A4%AA%E0%A5%8B%E0%A4%B7%E0%A4%A3%2C%20%E0%A4%86%E0%A4%AF%20%E0%A4%B9%E0%A4%B2%E0%A4%AB%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%BE%20%E0%A4%B5%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%87%E0%A4%A6%2021%3A%20https%3A%2F%2Fthelawgazette.in%2Fjudgments%2Fmatrimonial-cruelty-maintenance-article-21-hc.html"
+        >
+          WhatsApp पर शेयर करें
+        </a>
+      </div>
+
+      <p class="disclaimer-text">
+        अस्वीकरण: यह सामग्री केवल सामान्य कानूनी जागरूकता और शैक्षणिक जानकारी के उद्देश्य से प्रस्तुत की गई है; यह औपचारिक विधिक परामर्श नहीं है। — The Law Gazette
+      </p>
+
+      <!-- Final Author Block: Name + Photo -->
+      <footer class="author-box" aria-label="Author Details">
+        <img
+          src="../author.jpg"
+          alt="Ajit Choudhary"
+          class="author-img"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2274%22 height=%2274%22 viewBox=%220 0 74 74%22><rect width=%2274%22 height=%2274%22 fill=%22%230f2342%22/><text x=%2237%22 y=%2244%22 font-size=%2224%22 font-family=%22sans-serif%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>AC</text></svg>';"
+        />
+        <div class="author-info">
+          <div class="tag">लेखक / Author</div>
+          <div class="name">Ajit Choudhary</div>
+          <div class="site">The Law Gazette • thelawgazette.in</div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById("searchInput");
+      const resetBtn = document.getElementById("resetBtn");
+      const fontBtn = document.getElementById("fontBtn");
+      const printBtn = document.getElementById("printBtn");
+      const chips = document.querySelectorAll("#filterChips .chip");
+      const sections = document.querySelectorAll("#judgmentArticle .content-section");
+      const statusMsg = document.getElementById("statusMsg");
+      const emptyMatch = document.getElementById("emptyMatch");
+      const progressBar = document.getElementById("progressBar");
+
+      const searchTargets = Array.from(document.querySelectorAll("[data-searchable]"));
+      const snapshotMap = new Map();
+      searchTargets.forEach((el) => snapshotMap.set(el, el.innerHTML));
+
+      let activeTag = "all";
+      let largeFont = false;
+
+      function escapeRegExp(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+
+      function applySearchAndFilter() {
+        const raw = searchInput.value.trim();
+        const lower = raw.toLowerCase();
+
+        searchTargets.forEach((el) => {
+          el.innerHTML = snapshotMap.get(el);
+        });
+
+        let shown = 0;
+
+        sections.forEach((sec) => {
+          const tags = (sec.getAttribute("data-tags") || "").split(/\s+/);
+          const tagOk = activeTag === "all" || tags.includes(activeTag);
+          const textOk = !lower || sec.textContent.toLowerCase().includes(lower);
+
+          if (tagOk && textOk) {
+            sec.style.display = "";
+            shown++;
+
+            if (raw) {
+              const regex = new RegExp(`(${escapeRegExp(raw)})`, "gi");
+              sec.querySelectorAll("p, li, td, figcaption, .tag-pill").forEach((node) => {
+                const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+                const textNodes = [];
+                let current;
+                while ((current = walker.nextNode())) {
+                  if (current.nodeValue.trim() && current.parentNode.tagName !== "MARK") {
+                    textNodes.push(current);
+                  }
+                }
+                textNodes.forEach((tNode) => {
+                  if (tNode.nodeValue.toLowerCase().includes(lower)) {
+                    const span = document.createElement("span");
+                    span.innerHTML = tNode.nodeValue.replace(regex, "<mark>$1</mark>");
+                    tNode.parentNode.replaceChild(span, tNode);
+                  }
+                });
+              });
+            }
+          } else {
+            sec.style.display = "none";
+          }
+        });
+
+        emptyMatch.style.display = shown === 0 ? "block" : "none";
+
+        if (raw && activeTag !== "all") {
+          statusMsg.textContent = `"${raw}" और चुने गए फ़िल्टर पर ${shown} खंड मिले।`;
+        } else if (raw) {
+          statusMsg.textContent = `"${raw}" के लिए ${shown} खंड मिले।`;
+        } else if (activeTag !== "all") {
+          statusMsg.textContent = `चुने गए विषय पर ${shown} खंड दिख रहे हैं।`;
+        } else {
+          statusMsg.textContent = `सभी ${sections.length} खंड प्रदर्शित हैं। किसी भी शब्द या टैग से तुरंत खोजें।`;
+        }
+      }
+
+      searchInput.addEventListener("input", applySearchAndFilter);
+
+      resetBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        activeTag = "all";
+        chips.forEach((c) => c.classList.remove("active"));
+        document.querySelector('#filterChips .chip[data-tag="all"]').classList.add("active");
+        applySearchAndFilter();
+      });
+
+      chips.forEach((chip) => {
+        chip.addEventListener("click", function () {
+          chips.forEach((c) => c.classList.remove("active"));
+          this.classList.add("active");
+          activeTag = this.getAttribute("data-tag");
+          applySearchAndFilter();
+        });
+      });
+
+      fontBtn.addEventListener("click", function () {
+        largeFont = !largeFont;
+        document.body.style.fontSize = largeFont ? "18px" : "16px";
+      });
+
+      printBtn.addEventListener("click", function () {
+        window.print();
+      });
+
+      window.addEventListener("scroll", function () {
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+        progressBar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+      });
+    })();
+  </script>
+</body>
+</html>
