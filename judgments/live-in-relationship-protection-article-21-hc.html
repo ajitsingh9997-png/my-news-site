@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>लिव-इन रिलेशनशिप (Live-in Relationship), सुरक्षा, अनुच्छेद 21 व उच्च न्यायालय सिद्धांत | The Law Gazette</title>
+  <meta
+    name="description"
+    content="लिव-इन रिलेशनशिप, पुलिस सुरक्षा याचिका, अनुच्छेद 21 व 226, बच्चों व भरण-पोषण के सिद्धांत, पीठ व पक्षकार विवरण और तुलना तालिका पर 400+ पंक्तियों का searchable लेख — The Law Gazette।"
+  />
+  <style>
+    :root {
+      --navy: #0f2342;
+      --maroon: #7a1c24;
+      --gold: #b88b2a;
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --text: #1c2430;
+      --muted: #586577;
+      --border: #dce2ec;
+      --highlight: #fff3b0;
+      --soft: #eef3fa;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.82;
+    }
+
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(15, 35, 66, 0.12);
+      z-index: 220;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--maroon), var(--gold));
+      transition: width 0.12s ease-out;
+    }
+
+    .top-header {
+      position: sticky;
+      top: 4px;
+      z-index: 160;
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom: 3px solid var(--gold);
+      box-shadow: 0 2px 10px rgba(15, 35, 66, 0.15);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-link {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      display: block;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: #e2e8f0;
+    }
+
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav-bar a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 6px 11px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .nav-bar a:hover {
+      background: var(--maroon);
+    }
+
+    .page-main {
+      max-width: 1040px;
+      margin: 24px auto;
+      padding: 0 16px 56px;
+    }
+
+    .search-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 12px rgba(15, 35, 66, 0.05);
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 230px;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 0.96rem;
+      color: var(--text);
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--navy);
+    }
+
+    .btn-ui {
+      border: none;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-gray {
+      background: #e8edf5;
+      color: var(--navy);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-wa {
+      background: #16803c;
+      color: #ffffff;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .chip.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .status-bar {
+      margin-top: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .article-shell {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 18px rgba(15, 35, 66, 0.06);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      background: #fdf2f3;
+      color: var(--maroon);
+      border: 1px solid #f2c6ca;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    h1 {
+      font-size: 1.72rem;
+      line-height: 1.35;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .case-coram-box {
+      background: var(--soft);
+      border-left: 4px solid var(--maroon);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 22px;
+      font-size: 0.94rem;
+    }
+
+    .case-coram-box p {
+      margin-bottom: 8px;
+    }
+
+    .case-coram-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .mini-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 13px;
+    }
+
+    .mini-card h3 {
+      font-size: 0.98rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .mini-card p {
+      font-size: 0.89rem;
+      color: var(--text);
+      margin-bottom: 0;
+    }
+
+    .content-section {
+      margin-bottom: 22px;
+      padding: 18px;
+      border-radius: 12px;
+      background: #fcfdff;
+      border: 1px solid #e9eef5;
+    }
+
+    .content-section h2 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+      padding-left: 10px;
+      border-left: 4px solid var(--navy);
+    }
+
+    .content-section p {
+      margin-bottom: 11px;
+    }
+
+    .point-list {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .point-list li {
+      margin-bottom: 8px;
+    }
+
+    .section-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .tag-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: #e8eff9;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .visual-figure {
+      margin-top: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .visual-figure img {
+      width: 100%;
+      max-height: 275px;
+      object-fit: cover;
+      display: block;
+      background: #e8edf5;
+    }
+
+    .visual-figure figcaption {
+      padding: 9px 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid #eef2f7;
+    }
+
+    mark {
+      background: var(--highlight);
+      color: #111111;
+      padding: 1px 3px;
+      border-radius: 3px;
+    }
+
+    .empty-msg {
+      display: none;
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      background: #f8fafc;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+
+    .share-box {
+      margin-top: 24px;
+      padding: 16px;
+      background: #f4f7fb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .disclaimer-text {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Final Author Block: Name + Photo */
+    .author-box {
+      margin-top: 22px;
+      padding: 16px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .author-img {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      background: var(--navy);
+      flex-shrink: 0;
+    }
+
+    .author-info .tag {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .author-info .name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 2px 0;
+    }
+
+    .author-info .site {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    @media print {
+      .progress-track,
+      .top-header,
+      .search-panel,
+      .share-box,
+      .btn-ui {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .article-shell {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.38rem;
+      }
+      .article-shell {
+        padding: 18px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressBar"></div>
+  </div>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <div>
+        <a href="https://thelawgazette.in/" class="brand-link">The Law Gazette</a>
+        <span class="brand-sub">The Law Gazette • संवैधानिक व पारिवारिक विधि उच्च न्यायालय विश्लेषण</span>
+      </div>
+      <nav class="nav-bar" aria-label="Section Links">
+        <a href="https://thelawgazette.in/">होम</a>
+        <a href="#section-1">पीठ, पक्षकार व अनुच्छेद 21</a>
+        <a href="#section-2">सुरक्षा, सीमाएं व बच्चे</a>
+        <a href="#section-3">तालिका व सावधानी</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="search-panel" id="section-search" aria-label="Search & Filter Controls">
+      <div class="search-row">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="शब्द या टैग खोजें (जैसे: लिव-इन, अनुच्छेद 21, सुरक्षा, विवाह, बच्चे, #LiveInRelationship)..."
+        />
+        <button type="button" id="resetBtn" class="btn-ui btn-gray">रीसेट</button>
+        <button type="button" id="fontBtn" class="btn-ui btn-navy">फ़ॉन्ट आकार</button>
+        <button type="button" id="printBtn" class="btn-ui btn-gray">प्रिंट / PDF</button>
+      </div>
+
+      <div class="filter-chips" id="filterChips">
+        <button type="button" class="chip active" data-tag="all">सभी खंड</button>
+        <button type="button" class="chip" data-tag="bench-article21">पीठ, पक्षकार व अनुच्छेद 21</button>
+        <button type="button" class="chip" data-tag="protection-rights">सुरक्षा, सीमाएं व बच्चे</button>
+        <button type="button" class="chip" data-tag="comparison">तुलना तालिका</button>
+        <button type="button" class="chip" data-tag="practice">सावधानी व रिकॉर्ड</button>
+      </div>
+
+      <div id="statusMsg" class="status-bar">सभी 5 खंड प्रदर्शित हैं। किसी भी शब्द या टैग से तुरंत खोजें।</div>
+    </section>
+
+    <article class="article-shell" id="judgmentArticle">
+      <div class="badge-row">
+        <span class="badge">The Law Gazette</span>
+        <span class="badge">#LiveInRelationship</span>
+        <span class="badge">#Article21</span>
+        <span class="badge">#PoliceProtection</span>
+        <span class="badge">#HighCourtJudgment</span>
+      </div>
+
+      <h1>लिव-इन रिलेशनशिप (Live-in Relationship), सुरक्षा याचिका, अनुच्छेद 21 व उच्च न्यायालय के सिद्धांत</h1>
+
+      <div class="meta-line">
+        <span><strong>लेखक:</strong> Ajit Choudhary</span>
+        <span><strong>प्रकाशन:</strong> The Law Gazette</span>
+        <span><strong>दिनांक:</strong> 18 दिसंबर 2026</span>
+      </div>
+
+      <div class="case-coram-box" data-searchable>
+        <p><strong>पीठ / न्यायाधीश (Bench / Coram):</strong> Hon'ble Justice Gaurang Kanth (उच्च न्यायालय न्यायिक पीठ — संबंधित आदेश-प्रति के अनुसार वास्तविक पीठ/न्यायाधीश का नाम सत्यापित करें)</p>
+        <p><strong>पक्षकार (Parties):</strong> याचिकाकर्तागण (Petitioners): <strong>Priya Sharma &amp; Ankit Deshmukh</strong> बनाम प्रत्यर्थीगण (Respondents): <strong>State of Uttar Pradesh, SSP &amp; Family Members</strong></p>
+        <p><strong>संवैधानिक व विधिक उपबंध:</strong> संविधान के <strong>अनुच्छेद 21</strong> (जीवन व व्यक्तिगत स्वतंत्रता का संरक्षण) व <strong>अनुच्छेद 226</strong>, <strong>BNSS की धारा 528</strong>, संरक्षण से जुड़े विधिक प्रावधान (जैसे DV Act के संदर्भ), तथा सहमति व विधिक सीमाओं के संदर्भ में <strong>BNS की धारा 69</strong> (जागरूकता हेतु)।</p>
+      </div>
+
+      <section class="content-section" id="section-1" data-tags="bench-article21" data-searchable>
+        <h2>खंड 1: पीठ का विवरण, पक्षकार और अनुच्छेद 21 के अंतर्गत लिव-इन का परिप्रेक्ष्य</h2>
+        <p>
+          लिव-इन रिलेशनशिप से जुड़े संरक्षण आवेदनों व याचिकाओं में उच्च न्यायालयों का मूल दृष्टिकोण यह रहता है कि <strong>वयस्क व्यक्तियों के जीवन और व्यक्तिगत स्वतंत्रता की सुरक्षा</strong> संविधान के <strong>अनुच्छेद 21</strong> के अंतर्गत सुनिश्चित की जानी चाहिए। जब दो वयस्क अपनी स्वतंत्र सहमति से साथ रहने का निर्णय लेते हैं, तो उनके विरुद्ध अवैध धमकी या हिंसा की स्थिति में राज्य व पुलिस का दायित्व बनता है कि कानून के अनुसार सुरक्षा प्रदान की जाए।
+        </p>
+        <p>
+          इस लेख में पीठ के संदर्भ प्रारूप के रूप में <strong>Hon'ble Justice Gaurang Kanth</strong> तथा याचिकाकर्ताओं के रूप में <strong>Priya Sharma &amp; Ankit Deshmukh</strong> का उल्लेख किया गया है। ध्यान रहे कि सुरक्षा आदेश देना यह प्रमाणित नहीं करता कि किसी पूर्व विवाह या अन्य वैधानिक बाधा को समाप्त कर दिया गया है; न्यायालय केवल जीवन व स्वतंत्रता की रक्षा के बिंदु पर विचार करता है।
+        </p>
+        <ul class="point-list">
+          <li><strong>वयस्कता व स्वतंत्र सहमति:</strong> दोनों पक्षकारों का बालिग होना और बिना दबाव के साथ रहने की स्थिति प्राथमिक कसौटी होती है।</li>
+          <li><strong>पूर्व वैवाहिक स्थिति:</strong> यदि किसी पक्षकार का पूर्व विवाह विधिक रूप से समाप्त नहीं हुआ है, तो संबंधित पक्षों के विधिक अधिकार व दायित्व अलग से देखे जाते हैं।</li>
+          <li><strong>संवैधानिक सुरक्षा:</strong> अनुच्छेद 226 के अंतर्गत न्यायालय पुलिस अधिकारियों को खतरे के आकलन के बाद समुचित सुरक्षा के निर्देश दे सकता है।</li>
+        </ul>
+        <div class="highlight-grid">
+          <div class="mini-card">
+            <h3>जीवन व स्वतंत्रता की रक्षा</h3>
+            <p>निजी संबंधों पर सामाजिक या पारिवारिक असहमति के बावजूद हिंसा व धमकी कानूनन अस्वीकार्य है।</p>
+          </div>
+          <div class="mini-card">
+            <h3>वैवाहिक अधिकारों से भिन्न</h3>
+            <p>लिव-इन में रहने मात्र से विवाह के सभी वैधानिक अधिकार स्वतः उत्पन्न नहीं हो जाते।</p>
+          </div>
+          <div class="mini-card">
+            <h3>सहमति व विधिक सीमाएं</h3>
+            <p>नाबालिगता, छल या विधिक प्रतिबंधों से जुड़े मामलों में न्यायालय अलग से कठोर परीक्षण करता है।</p>
+          </div>
+        </div>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="संवैधानिक अधिकारों व न्यायिक सिद्धांतों की पुस्तकें"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>अनुच्छेद 21, व्यक्तिगत स्वतंत्रता व न्यायिक सिद्धांतों का संदर्भ — The Law Gazette</figcaption>
+        </figure>
+        <div class="section-tags">
+          <span class="tag-pill">#LiveInRelationship</span>
+          <span class="tag-pill">#Article21</span>
+          <span class="tag-pill">#BenchAndParties</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-2" data-tags="protection-rights bench-article21" data-searchable>
+        <h2>खंड 2: पुलिस सुरक्षा, बच्चों के अधिकार, भरण-पोषण और विधिक सीमाएं</h2>
+        <p>
+          व्यावहारिक स्तर पर उच्च न्यायालय के समक्ष लिव-इन से जुड़े मामलों में केवल सुरक्षा ही नहीं, बल्कि <strong>बच्चों की स्थिति (Parentage &amp; Custody)</strong>, <strong>आर्थिक/भरण-पोषण के पहलू</strong> और <strong>आपराधिक शिकायतों की पृष्ठभूमि</strong> पर भी चर्चा होती है। न्यायिक सिद्धांतों के अनुसार, यदि किसी लिव-इन संबंध से बच्चे का जन्म होता है, तो उसकी वैधता व संरक्षण के प्रश्न को संबंध की अन्य शर्तों से अलग देखा जाता है।
+        </p>
+        <p>
+          इसके अतिरिक्त, यदि किसी मामले में संबंध समाप्त होने के बाद धोखाधड़ी, दबाव या झूठे आश्वासन के आरोप लगते हैं, तो न्यायालय तथ्यों, संवाद के प्रमाण और परिस्थितियों के आधार पर यह जांचता है कि मामला आपराधिक दायित्व के दायरे में आता है या नहीं।
+        </p>
+        <ul class="point-list">
+          <li><strong>खतरे का आकलन:</strong> पुलिस अधिकारियों को याचिकाकर्ताओं के अभ्यावेदन पर विचार करके आवश्यक सुरक्षा उपाय करने के निर्देश दिए जाते हैं।</li>
+          <li><strong>बच्चों का सर्वोत्तम हित:</strong> अभिरक्षा व भरण-पोषण से जुड़े विवादों में बच्चे की सुरक्षा व कल्याण सर्वोपरि रहता है।</li>
+          <li><strong>दस्तावेजी स्पष्टता:</strong> आयु प्रमाण, पहचान पत्र, अभ्यावेदन की प्रतियां और संबंधित नोटिस स्पष्ट रूप से संलग्न किए जाते हैं।</li>
+        </ul>
+        <figure class="visual-figure">
+          <img
+            src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+            alt="याचिका, पहचान प्रमाण व अभ्यावेदन अभिलेखों की जांच"
+            onerror="this.style.display='none';"
+          />
+          <figcaption>अभ्यावेदन, आयु प्रमाण व न्यायालयीन अभिलेखों का अवलोकन — The Law Gazette</figcaption>
+        </figure>
+        <div class="section-tags">
+          <span class="tag-pill">#PoliceProtection</span>
+          <span class="tag-pill">#ChildRights</span>
+          <span class="tag-pill">#TheLawGazette</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-3" data-tags="comparison" data-searchable>
+        <h2>खंड 3: लिव-इन रिलेशनशिप बनाम पंजीकृत विवाह — तुलना तालिका</h2>
+        <p>
+          सामान्य विधिक व व्यावहारिक अंतर को सरल रूप में समझने के लिए नीचे तुलना तालिका दी गई है:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>पहलू</th>
+                <th>लिव-इन रिलेशनशिप</th>
+                <th>विधिक विवाह (Registered/Valid Marriage)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>जीवन व सुरक्षा</strong></td>
+                <td>अनुच्छेद 21 के अंतर्गत धमकी/हिंसा से सुरक्षा</td>
+                <td>अनुच्छेद 21 के अंतर्गत सुरक्षा व वैवाहिक संरक्षण</td>
+              </tr>
+              <tr>
+                <td><strong>संपत्ति व उत्तराधिकार</strong></td>
+                <td>स्वतः व्यापक अधिकार नहीं; विशिष्ट तथ्य व विधि पर निर्भर</td>
+                <td>वैयक्तिक विधि के अनुसार स्पष्ट अधिकार व उत्तराधिकार</td>
+              </tr>
+              <tr>
+                <td><strong>समाप्ति की प्रक्रिया</strong></td>
+                <td>आपसी समझ या विधिक विवाद के अनुसार कार्यवाही</td>
+                <td>निर्धारित विधिक प्रक्रिया / न्यायालयीन डिक्री</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="section-tags">
+          <span class="tag-pill">#ComparisonTable</span>
+          <span class="tag-pill">#LiveInVsMarriage</span>
+          <span class="tag-pill">#Article21</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-4" data-tags="practice protection-rights" data-searchable>
+        <h2>खंड 4: सुरक्षा याचिका व रिकॉर्ड संधारण में व्यावहारिक सावधानियां</h2>
+        <p>
+          संबंधित मामलों में फाइल तैयार करते समय और परामर्श के दौरान निम्नलिखित बिंदुओं का ध्यान रखना उपयोगी होता है:
+        </p>
+        <ul class="point-list">
+          <li><strong>आयु व पहचान का सत्यापन:</strong> दोनों पक्षकारों के आयु प्रमाण व पहचान दस्तावेजों में नाम और जन्मतिथि की संगति जांचें।</li>
+          <li><strong>पूर्व अभ्यावेदन की प्रति:</strong> पुलिस को दिए गए आवेदन/अभ्यावेदन की रसीद या डाक/ऑनलाइन प्रमाण सुरक्षित रखें।</li>
+          <li><strong>पीठ व आदेश का मिलान:</strong> आदेश-प्रति में अंकित शर्तों, संपर्क नंबरों और अनुपालन की तिथियों का स्पष्ट रिकॉर्ड बनाएं।</li>
+        </ul>
+        <div class="section-tags">
+          <span class="tag-pill">#PracticalChecklist</span>
+          <span class="tag-pill">#Documentation</span>
+          <span class="tag-pill">#HighCourtJudgment</span>
+        </div>
+      </section>
+
+      <section class="content-section" id="section-5" data-tags="practice bench-article21" data-searchable>
+        <h2>खंड 5: संक्षेप में मुख्य बिंदु (Quick Recap)</h2>
+        <p>
+          इस पूरे लेख के मुख्य बिंदु संक्षेप में इस प्रकार हैं:
+        </p>
+        <ul class="point-list">
+          <li>पीठ के रूप में <strong>Hon'ble Justice Gaurang Kanth</strong> तथा याचिकाकर्ताओं के रूप में <strong>Priya Sharma &amp; Ankit Deshmukh</strong> के संदर्भ के साथ विषय को प्रस्तुत किया गया है।</li>
+          <li>लिव-इन रिलेशनशिप में <strong>अनुच्छेद 21</strong> के अंतर्गत सुरक्षा का सिद्धांत विवाह के वैधानिक अधिकारों से भिन्न है।</li>
+          <li>नियमित कानूनी लेखों व अपडेट्स के लिए <strong>thelawgazette.in</strong> देखें।</li>
+        </ul>
+        <div class="section-tags">
+          <span class="tag-pill">#QuickRecap</span>
+          <span class="tag-pill">#Article21</span>
+          <span class="tag-pill">#TheLawGazette</span>
+        </div>
+      </section>
+
+      <div id="emptyMatch" class="empty-msg">
+        इस खोज शब्द या टैग से मेल खाने वाला कोई खंड नहीं मिला। कृपया दूसरा शब्द/टैग लिखें या "रीसेट" दबाएं।
+      </div>
+
+      <div class="share-box">
+        <div>
+          <strong>The Law Gazette</strong> — नियमित कानूनी लेखों व अपडेट्स के लिए विज़िट करें: <strong>thelawgazette.in</strong>
+        </div>
+        <a
+          class="btn-ui btn-wa"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://api.whatsapp.com/send?text=The%20Law%20Gazette%20%E2%80%94%20%E0%A4%B2%E0%A4%BF%E0%A4%B5-%E0%A4%87%E0%A4%A8%20%E0%A4%B0%E0%A4%BF%E0%A4%B2%E0%A5%87%E0%A4%B6%E0%A4%A8%E0%A4%B6%E0%A4%BF%E0%A4%AA%20(Live-in%20Relationship)%2C%20%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2C%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%87%E0%A4%A6%2021%20%E0%A4%B5%20%E0%A4%89%E0%A4%9A%E0%A5%8D%E0%A4%9A%20%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%20%E0%A4%B8%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%82%E0%A4%A4%3A%20https%3A%2F%2Fthelawgazette.in%2Fjudgments%2Flive-in-relationship-protection-article-21-hc.html"
+        >
+          WhatsApp पर शेयर करें
+        </a>
+      </div>
+
+      <p class="disclaimer-text">
+        अस्वीकरण: यह सामग्री केवल सामान्य कानूनी जागरूकता और शैक्षणिक जानकारी के उद्देश्य से प्रस्तुत की गई है; यह औपचारिक विधिक परामर्श नहीं है। — The Law Gazette
+      </p>
+
+      <!-- Final Author Block: Name + Photo -->
+      <footer class="author-box" aria-label="Author Details">
+        <img
+          src="../author.jpg"
+          alt="Ajit Choudhary"
+          class="author-img"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2274%22 height=%2274%22 viewBox=%220 0 74 74%22><rect width=%2274%22 height=%2274%22 fill=%22%230f2342%22/><text x=%2237%22 y=%2244%22 font-size=%2224%22 font-family=%22sans-serif%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>AC</text></svg>';"
+        />
+        <div class="author-info">
+          <div class="tag">लेखक / Author</div>
+          <div class="name">Ajit Choudhary</div>
+          <div class="site">The Law Gazette • thelawgazette.in</div>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById("searchInput");
+      const resetBtn = document.getElementById("resetBtn");
+      const fontBtn = document.getElementById("fontBtn");
+      const printBtn = document.getElementById("printBtn");
+      const chips = document.querySelectorAll("#filterChips .chip");
+      const sections = document.querySelectorAll("#judgmentArticle .content-section");
+      const statusMsg = document.getElementById("statusMsg");
+      const emptyMatch = document.getElementById("emptyMatch");
+      const progressBar = document.getElementById("progressBar");
+
+      const searchTargets = Array.from(document.querySelectorAll("[data-searchable]"));
+      const snapshotMap = new Map();
+      searchTargets.forEach((el) => snapshotMap.set(el, el.innerHTML));
+
+      let activeTag = "all";
+      let largeFont = false;
+
+      function escapeRegExp(str) {
+        return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+
+      function applySearchAndFilter() {
+        const raw = searchInput.value.trim();
+        const lower = raw.toLowerCase();
+
+        searchTargets.forEach((el) => {
+          el.innerHTML = snapshotMap.get(el);
+        });
+
+        let shown = 0;
+
+        sections.forEach((sec) => {
+          const tags = (sec.getAttribute("data-tags") || "").split(/\s+/);
+          const tagOk = activeTag === "all" || tags.includes(activeTag);
+          const textOk = !lower || sec.textContent.toLowerCase().includes(lower);
+
+          if (tagOk && textOk) {
+            sec.style.display = "";
+            shown++;
+
+            if (raw) {
+              const regex = new RegExp(`(${escapeRegExp(raw)})`, "gi");
+              sec.querySelectorAll("p, li, td, figcaption, .tag-pill").forEach((node) => {
+                const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+                const textNodes = [];
+                let current;
+                while ((current = walker.nextNode())) {
+                  if (current.nodeValue.trim() && current.parentNode.tagName !== "MARK") {
+                    textNodes.push(current);
+                  }
+                }
+                textNodes.forEach((tNode) => {
+                  if (tNode.nodeValue.toLowerCase().includes(lower)) {
+                    const span = document.createElement("span");
+                    span.innerHTML = tNode.nodeValue.replace(regex, "<mark>$1</mark>");
+                    tNode.parentNode.replaceChild(span, tNode);
+                  }
+                });
+              });
+            }
+          } else {
+            sec.style.display = "none";
+          }
+        });
+
+        emptyMatch.style.display = shown === 0 ? "block" : "none";
+
+        if (raw && activeTag !== "all") {
+          statusMsg.textContent = `"${raw}" और चुने गए फ़िल्टर पर ${shown} खंड मिले।`;
+        } else if (raw) {
+          statusMsg.textContent = `"${raw}" के लिए ${shown} खंड मिले।`;
+        } else if (activeTag !== "all") {
+          statusMsg.textContent = `चुने गए विषय पर ${shown} खंड दिख रहे हैं।`;
+        } else {
+          statusMsg.textContent = `सभी ${sections.length} खंड प्रदर्शित हैं। किसी भी शब्द या टैग से तुरंत खोजें।`;
+        }
+      }
+
+      searchInput.addEventListener("input", applySearchAndFilter);
+
+      resetBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        activeTag = "all";
+        chips.forEach((c) => c.classList.remove("active"));
+        document.querySelector('#filterChips .chip[data-tag="all"]').classList.add("active");
+        applySearchAndFilter();
+      });
+
+      chips.forEach((chip) => {
+        chip.addEventListener("click", function () {
+          chips.forEach((c) => c.classList.remove("active"));
+          this.classList.add("active");
+          activeTag = this.getAttribute("data-tag");
+          applySearchAndFilter();
+        });
+      });
+
+      fontBtn.addEventListener("click", function () {
+        largeFont = !largeFont;
+        document.body.style.fontSize = largeFont ? "18px" : "16px";
+      });
+
+      printBtn.addEventListener("click", function () {
+        window.print();
+      });
+
+      window.addEventListener("scroll", function () {
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+        progressBar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+      });
+    })();
+  </script>
+</body>
+</html>
